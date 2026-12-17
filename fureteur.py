@@ -1210,7 +1210,10 @@ def send_best_offers(dem: pd.DataFrame, to: str, n: int = 10) -> bool:
     from email.mime.multipart import MIMEMultipart
     from email.mime.text import MIMEText
 
-    user, pwd = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASS")
+    user = (os.environ.get("SMTP_USER") or "").strip()
+    # un mot de passe d'application Gmail = 16 lettres ; on retire espaces et retours à la ligne
+    pwd = re.sub(r"\s+", "", os.environ.get("SMTP_PASS") or "")
+    to = re.sub(r"\s+", "", to or "")
     if not (to and user and pwd):
         log("Courriel non envoyé : SMTP_USER / SMTP_PASS / destinataire manquants.")
         return False
@@ -1247,16 +1250,32 @@ def send_best_offers(dem: pd.DataFrame, to: str, n: int = 10) -> bool:
     msg.attach(MIMEText("\n\n".join(rows_txt), "plain", "utf-8"))
     msg.attach(MIMEText(body_html, "html", "utf-8"))
     host = os.environ.get("SMTP_HOST", "smtp.gmail.com")
-    port = int(os.environ.get("SMTP_PORT", "465"))
-    try:
-        with smtplib.SMTP_SSL(host, port, timeout=60) as smtp:
-            smtp.login(user, pwd)
-            smtp.sendmail(user, [x.strip() for x in to.split(",")], msg.as_string())
-        log(f"Courriel envoyé à {to} ({len(top)} offres, {n_new} nouvelles).")
-        return True
-    except Exception as e:  # noqa: BLE001
-        log(f"!! Courriel non envoyé : {e}")
-        return False
+    log(f"Courriel : compte {user[:3]}…@{user.split('@')[-1]}, mot de passe de {len(pwd)} "
+        f"caractères (Gmail : 16 attendus)")
+    rcpt = [x for x in to.split(",") if x]
+    errors = []
+    for port in (int(os.environ.get("SMTP_PORT", "465")), 587):
+        try:
+            if port == 465:
+                smtp = smtplib.SMTP_SSL(host, port, timeout=60)
+            else:
+                smtp = smtplib.SMTP(host, port, timeout=60)
+                smtp.ehlo()
+                smtp.starttls()
+                smtp.ehlo()
+            with smtp:
+                smtp.login(user, pwd)
+                smtp.sendmail(user, rcpt, msg.as_string())
+            log(f"Courriel envoyé à {to} ({len(top)} offres, {n_new} nouvelles), port {port}.")
+            return True
+        except smtplib.SMTPAuthenticationError as e:
+            log(f"!! Gmail refuse l'identifiant ou le mot de passe ({e.smtp_code}) : vérifie que "
+                "SMTP_USER est l'adresse complète et SMTP_PASS un mot de passe D'APPLICATION.")
+            return False
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"port {port} : {type(e).__name__} {e}")
+    log("!! Courriel non envoyé : " + " | ".join(errors))
+    return False
 
 
 # ----------------------------------------------------------------------------
