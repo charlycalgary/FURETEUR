@@ -1253,6 +1253,13 @@ def send_best_offers(dem: pd.DataFrame, to: str, n: int = 10) -> bool:
     log(f"Courriel : compte {user[:3]}…@{user.split('@')[-1]}, mot de passe de {len(pwd)} "
         f"caractères (Gmail : 16 attendus)")
     rcpt = [x for x in to.split(",") if x]
+    if not user.isascii() or not re.fullmatch(r"[^@\s]+@[^@\s]+\.[a-z]+", user):
+        log("!! SMTP_USER contient des caractères inattendus (copier-coller ?) : retape-le.")
+    if not re.fullmatch(r"[a-zA-Z]{16}", pwd):
+        kinds = sorted({"chiffres" if c.isdigit() else "lettres" if c.isascii() and c.isalpha()
+                        else "symboles/invisibles" for c in pwd})
+        log(f"!! SMTP_PASS ne ressemble pas à un mot de passe d'application Gmail "
+            f"(16 lettres) : il contient {', '.join(kinds)}.")
     errors = []
     for port in (int(os.environ.get("SMTP_PORT", "465")), 587):
         stage = "connexion"
