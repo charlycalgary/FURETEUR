@@ -1255,6 +1255,7 @@ def send_best_offers(dem: pd.DataFrame, to: str, n: int = 10) -> bool:
     rcpt = [x for x in to.split(",") if x]
     errors = []
     for port in (int(os.environ.get("SMTP_PORT", "465")), 587):
+        stage = "connexion"
         try:
             if port == 465:
                 smtp = smtplib.SMTP_SSL(host, port, timeout=60)
@@ -1264,7 +1265,9 @@ def send_best_offers(dem: pd.DataFrame, to: str, n: int = 10) -> bool:
                 smtp.starttls()
                 smtp.ehlo()
             with smtp:
+                stage = "identification"
                 smtp.login(user, pwd)
+                stage = "envoi"
                 smtp.sendmail(user, rcpt, msg.as_string())
             log(f"Courriel envoyé à {to} ({len(top)} offres, {n_new} nouvelles), port {port}.")
             return True
@@ -1273,7 +1276,7 @@ def send_best_offers(dem: pd.DataFrame, to: str, n: int = 10) -> bool:
                 "SMTP_USER est l'adresse complète et SMTP_PASS un mot de passe D'APPLICATION.")
             return False
         except Exception as e:  # noqa: BLE001
-            errors.append(f"port {port} : {type(e).__name__} {e}")
+            errors.append(f"port {port}, étape {stage} : {type(e).__name__} {e}")
     log("!! Courriel non envoyé : " + " | ".join(errors))
     return False
 
