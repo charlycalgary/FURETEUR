@@ -503,8 +503,8 @@ def collect_proactive(cats: list[str], sess) -> list[pd.DataFrame]:
     reader = pd.read_csv(path, dtype=str, encoding="utf-8-sig", on_bad_lines="skip",
                          chunksize=250_000, low_memory=False, usecols=lambda c: c in needed)
     for chunk in reader:
-        text = get(chunk, "description_en") + " " + get(chunk, "description_fr") + " " + \
-            get(chunk, "comments_en") + " " + get(chunk, "comments_fr")
+        # description seulement : les commentaires citent souvent d'autres services en passant
+        text = get(chunk, "description_en") + " " + get(chunk, "description_fr")
         for k in cats:
             cat = CATEGORIES[k]
             m = match_mask(text, None, cat)
