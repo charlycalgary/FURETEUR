@@ -245,8 +245,8 @@ def get(df: pd.DataFrame, col: str | None) -> pd.Series:
 
 def to_date(s: pd.Series) -> pd.Series:
     s = s.replace({"": None})
-    try:
-        return pd.to_datetime(s, errors="coerce", format="mixed").dt.tz_localize(None)
+    try:  # utc=True : accepte les dates avec et sans fuseau horaire dans la même colonne
+        return pd.to_datetime(s, errors="coerce", format="mixed", utc=True).dt.tz_localize(None)
     except (TypeError, ValueError):
         out = pd.to_datetime(s, errors="coerce")
         try:
@@ -353,6 +353,9 @@ def download(url: str, name: str, sess=None, retries=3, max_age_h: float = 20) -
             return path
         except Exception as e:  # noqa: BLE001
             log(f"  échec ({e}); essai {i + 1}/{retries}")
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            if code in (400, 401, 403, 404, 410):  # erreur définitive : inutile de réessayer
+                break
             time.sleep(3 * (i + 1))
     if have:
         log("  source injoignable : utilisation de la dernière copie en cache")
