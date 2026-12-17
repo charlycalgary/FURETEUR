@@ -172,6 +172,19 @@ CATEGORIES["soudure"].update({
 })
 
 # Une publication privée n'est retenue que si elle exprime une demande (cherche, besoin, etc.)
+# Projets de développement logiciel ou d'audio : ce ne sont pas des demandes de SERVICE
+DEV_EXCLUDE = [
+    r"\b(app|apps|application|website|web ?site|landing page|saas|software|bot|chatbot|"
+    r"plugin|platform|api|wordpress|shopify|crm|dashboard|ui|ux)\b.{0,40}"
+    r"\b(develop\w*|build\w*|design\w*|creat\w*|integrat\w*|review)\b",
+    r"\b(develop\w*|build|building|design|create|creating|integrat\w*)\b.{0,40}"
+    r"\b(app|apps|application|website|web ?site|saas|software|bot|chatbot|platform|system|tool)\b",
+    r"google ads|facebook ads|\bseo\b|voice.?over|audio data|dialogue recording|transcription",
+    r"\btranslator\b|recruiters? needed",
+]
+for _k in ("centres_appels", "prise_rdv", "cours_francais", "tef_tcf"):
+    CATEGORIES[_k]["exclude"] = CATEGORIES[_k]["exclude"] + DEV_EXCLUDE
+
 INTENT_RE = re.compile(
     r"looking for|\bneed(s|ed|ing)?\b|seeking|searching for|\bwanted\b|\bhiring\b|"
     r"recommend|anyone know|does anyone|who (does|can|do)|\bquote\b|\bwtb\b|\biso\b|"
@@ -449,9 +462,10 @@ def collect_canadabuys(kind: str, cats: list[str], years: int, sess) -> list[pd.
         }
         text = (get(df, c["title"]) + " " + get(df, c["desc"]) + " " +
                 get(df, c["unspscd"]) + " " + get(df, c["gsind"]))
+        strong = get(df, c["title"]) + " " + get(df, c["unspscd"]) + " " + get(df, c["gsind"])
         for k in cats:
             cat = CATEGORIES[k]
-            m = match_mask(text, get(df, c["unspsc"]), cat)
+            m = match_mask(strong, get(df, c["unspsc"]), cat)
             if cat["scope"] == "AB":
                 m &= is_alberta(get(df, c["region"]))
             sub = df[m]
@@ -609,10 +623,11 @@ def collect_apc(cats: list[str], sess, skip_api=False) -> list[pd.DataFrame]:
         "status": find_col(df, "tenderStatus", "statut", "status"),
     }
     text = get(df, c["title"]) + " " + get(df, c["desc"]) + " " + get(df, c["unspscd"])
+    strong = get(df, c["title"]) + " " + get(df, c["unspscd"])
     frames = []
     for k in cats:
         cat = CATEGORIES[k]
-        sub = df[match_mask(text, get(df, c["unspsc"]), cat)].copy()
+        sub = df[match_mask(strong, get(df, c["unspsc"]), cat)].copy()
         if sub.empty:
             continue
         log(f"  APC/{k} : {len(sub)} avis AB- trouvés"
@@ -835,13 +850,16 @@ def collect_open(cats: list[str], sess) -> pd.DataFrame:
     }
     text = (get(df, c["title"]) + " " + get(df, c["desc"]) + " " +
             get(df, c["unspscd"]) + " " + get(df, c["gsind"]))
+    # Le classement se fait sur le titre et la catégorie de bien/service, pas sur la longue
+    # description (qui mentionne souvent « nettoyage » ou « centre d'appels » en passant).
+    strong = get(df, c["title"]) + " " + get(df, c["unspscd"]) + " " + get(df, c["gsind"])
     ref = get(df, c["ref"])
     region = get(df, c["region"])
     region = region.where(~(ref.str.upper().str.startswith("AB-") & (region == "")), "Alberta")
     out = []
     for k in cats:
         cat = CATEGORIES[k]
-        m = match_mask(text, get(df, c["unspsc"]), cat)
+        m = match_mask(strong, get(df, c["unspsc"]), cat)
         if cat["scope"] == "AB":
             m &= is_alberta(region) | ref.str.upper().str.startswith("AB-")
         sub = df[m]
@@ -1005,8 +1023,12 @@ def feed_rows(items, source, cats, max_age, need_intent=True, lieu="") -> list[d
 def collect_reddit(cats: list[str], sess, max_age: int) -> list[dict]:
     """Publications Reddit récentes où quelqu'un CHERCHE un de ces services
     (flux RSS publics de recherche, un par communauté)."""
+    import os
     from urllib.parse import quote
-    rows = []
+    if os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("FORCER_REDDIT") != "1":
+        log("  Reddit ignoré : Reddit bloque les serveurs de GitHub (utilise Google Alertes).")
+        return []
+    rows, fails = [], 0
     for k in cats:
         cat = CATEGORIES[k]
         terms = cat.get("search") or []
@@ -1023,8 +1045,13 @@ def collect_reddit(cats: list[str], sess, max_age: int) -> list[dict]:
                     r = sess.get(url, timeout=30)
                 r.raise_for_status()
             except Exception as e:  # noqa: BLE001
-                log(f"  Reddit r/{sub} : {e}")
+                log(f"  Reddit r/{sub} : {str(e)[:60]}")
+                fails += 1
+                if fails >= 3:
+                    log("  Reddit refuse les requêtes : source abandonnée pour cette exécution.")
+                    return rows
                 continue
+            fails = 0
             time.sleep(2.5)  # politesse envers Reddit
             lieu = "Alberta" if sub.lower() in {
                 "alberta", "edmonton", "calgary", "reddeer", "lethbridge", "fortmcmurray",
