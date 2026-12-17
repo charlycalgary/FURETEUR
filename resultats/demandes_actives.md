@@ -1,12 +1,11 @@
-# Fureteur — mis à jour le 2026-12-17 20:21
-**30 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-17 21:10
+**27 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (11)
+## Centres d'appels (10)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
 |  | ★★ | [Drive Sales Through Cold Calling](https://www.freelancer.com/projects/cold-calling/Drive-Sales-Through-Cold-Calling) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Commission Sales for SMB Services](https://www.freelancer.com/projects/lead-generation/Commission-Sales-for-SMB-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call center agent](https://www.freelancer.com/projects/call-center/Call-center-agent-40870268) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [URGENT – Immediate Availability Required.](https://www.freelancer.com/projects/telugu-translator/URGENT-Immediate-Availability-Required) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Fluent English Cold Caller — 500 Calls to Trucking Owner-Operators (US) -- 2](https://www.freelancer.com/projects/audio-services/Fluent-English-Cold-Caller-Calls-40869897) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -23,7 +22,7 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
-## Prise de rendez-vous (17)
+## Prise de rendez-vous (15)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -39,11 +38,9 @@
 |  | ★★ | [Appointment Setter for Sales Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setter-for-Sales-Calls-40866444) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Appointment Setter - Call US Trade Owners (100% Commission)](https://www.freelancer.com/projects/cold-calling/Appointment-Setter-Call-Trade-Owners) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Sales Closer / US, UK, EU, Australia, Middle East / 10% Commission](https://www.freelancer.com/projects/sales/Sales-Closer-Australia-Middle-East) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [VFS Global Appointment Booking Bot](https://www.freelancer.com/projects/bot-development/VFS-Global-Appointment-Booking-Bot) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Missouri Healthcare Preceptor Appointment Setter](https://www.freelancer.com/projects/lead-generation/Missouri-Healthcare-Preceptor) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [India-Based LinkedIn Appointment Setter](https://www.freelancer.com/projects/lead-generation/India-Based-LinkedIn-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Sales Closer for Booking Systems and Custom Software / 10% Commission ( US, UK, EU, USA, A](https://www.freelancer.com/projects/sales-management/Sales-Closer-for-Booking-Systems) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Private Jet Client Connector – 50% Profit Share Per Booked Flight](https://www.freelancer.com/projects/sales/Private-Jet-Client-Connector-Profit) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
