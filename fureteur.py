@@ -180,7 +180,7 @@ DEV_EXCLUDE = [
     r"\b(develop\w*|build|building|design|create|creating|integrat\w*)\b.{0,40}"
     r"\b(app|apps|application|website|web ?site|saas|software|bot|chatbot|platform|system|tool)\b",
     r"google ads|facebook ads|\bseo\b|voice.?over|audio data|dialogue recording|transcription",
-    r"\btranslator\b|recruiters? needed",
+    r"\btranslator\b|recruiters? needed|\bbot\b|booked flight|profit share",
 ]
 for _k in ("centres_appels", "prise_rdv", "cours_francais", "tef_tcf"):
     CATEGORIES[_k]["exclude"] = CATEGORIES[_k]["exclude"] + DEV_EXCLUDE
