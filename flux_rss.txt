@@ -1,0 +1,12 @@
+# Une adresse de flux RSS par ligne. Les lignes commençant par # sont ignorées.
+#
+# Comment ajouter Kijiji, Facebook, des babillards, etc. :
+#   1. Va sur https://www.google.com/alerts
+#   2. Crée une alerte, par exemple :
+#        "looking for a welder" Alberta
+#        site:kijiji.ca cleaner Edmonton
+#        "cherche" "cours de français" Calgary
+#        "TEF Canada" tutor
+#   3. Options > Diffuser sur : Flux RSS
+#   4. Copie l'adresse du flux et colle-la ci-dessous (une par ligne).
+#

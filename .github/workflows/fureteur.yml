@@ -1,0 +1,89 @@
+name: Fureteur 24-7
+
+on:
+  schedule:
+    - cron: "17 * * * *"    # chaque heure : demandes actives (mode rapide)
+    - cron: "41 10 * * *"   # chaque jour vers 3 h 41 (heure d'Edmonton) : recherche complète
+  workflow_dispatch:         # bouton « Run workflow » pour lancer à la main
+    inputs:
+      mode:
+        description: "rapide ou complet"
+        default: "complet"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: fureteur
+  cancel-in-progress: false
+
+jobs:
+  fureter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - run: pip install -r requirements.txt
+
+      - name: Choisir le mode
+        id: mode
+        run: |
+          if [ "${{ github.event.schedule }}" = "17 * * * *" ] || [ "${{ inputs.mode }}" = "rapide" ]; then
+            echo "m=rapide" >> "$GITHUB_OUTPUT"
+          else
+            echo "m=complet" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Cache séparé : le mode rapide ne recharge pas les gros fichiers du mode complet
+      - name: Restaurer le cache des données
+        uses: actions/cache@v4
+        with:
+          path: cache_fureteur
+          key: ${{ steps.mode.outputs.m }}-${{ github.run_id }}
+          restore-keys: ${{ steps.mode.outputs.m }}-
+
+      - name: Lancer le fureteur
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: |
+          if [ "${{ steps.mode.outputs.m }}" = "rapide" ]; then
+            # chaque heure : demandes actives + courriel des 10 meilleures offres
+            python fureteur.py --rapide --top 10 -o resultats/demandes_actives.xlsx \
+              --etat resultats/etat_fureteur.json --nouveautes resultats/nouveautes.md
+          else
+            unset EMAIL_TO   # pas de 2e courriel pour la recherche complète de la nuit
+            python fureteur.py -o resultats/contrats.xlsx \
+              --etat resultats/etat_fureteur.json --nouveautes resultats/nouveautes.md
+          fi
+
+      - name: Publier les résultats dans le dépôt
+        run: |
+          git config user.name "fureteur-bot"
+          git config user.email "fureteur-bot@users.noreply.github.com"
+          git add resultats
+          git diff --cached --quiet || git commit -m "Mise à jour $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase --autostash || true
+          git push
+
+      # Les demandes sont déjà envoyées par courriel chaque heure ; ici on signale
+      # surtout les nouveaux contrats trouvés par la recherche complète de la nuit.
+      - name: Alerte s'il y a des nouveautés (notification GitHub sur le téléphone)
+        if: steps.mode.outputs.m == 'complet'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s resultats/nouveautes.md ]; then
+            N=$(grep -c '^- ' resultats/nouveautes.md || true)
+            gh issue create --title "🆕 $N nouveauté(s) — $(TZ=America/Edmonton date +'%Y-%m-%d %H:%M')" \
+              --body-file resultats/nouveautes.md
+          fi
