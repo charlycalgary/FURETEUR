@@ -1,11 +1,11 @@
-# Fureteur — mis à jour le 2026-12-18 00:47
-**29 demandes actives** · **18 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-18 00:56
+**29 demandes actives** · **148 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (11)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [AI Voice Intake Agent Setup](https://www.freelancer.com/projects/ai-voice-agents/Voice-Intake-Agent-Setup) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [AI Voice Intake Agent Setup](https://www.freelancer.com/projects/ai-voice-agents/Voice-Intake-Agent-Setup) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Drive Sales Through Cold Calling](https://www.freelancer.com/projects/cold-calling/Drive-Sales-Through-Cold-Calling) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call center agent](https://www.freelancer.com/projects/call-center/Call-center-agent-40870268) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [URGENT – Immediate Availability Required.](https://www.freelancer.com/projects/telugu-translator/URGENT-Immediate-Availability-Required) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -27,8 +27,8 @@
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [AI Voice Intake Agent Setup](https://www.freelancer.com/projects/ai-voice-agents/Voice-Intake-Agent-Setup) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [AI Voice Intake Agent Setup](https://www.freelancer.com/projects/ai-voice-agents/Voice-Intake-Agent-Setup) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Appointment Setter](https://www.freelancer.com/projects/lead-generation/Sales-Appointment-Setter-fix) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Holistic Wellness Lead Generation Specialist](https://www.freelancer.com/projects/lead-generation/Holistic-Wellness-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Client Acquisition Partners Needed](https://www.freelancer.com/projects/b2b-marketing/Client-Acquisition-Partners-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -50,10 +50,19 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [W6895-270580 - RFSO - High Pressure and Standard Welding — Please note that late submissio](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031753?anId=ANONYMOUS) | CanadaBuys | 2027-01-12 | Abou Ahmad, Kassan (SPAC/PSPC) (il-lui / he-him) / kassan.abouahmad@tpsgc-pwgsc.gc.ca |
 
-## Nettoyage – Alberta — contrats qui finissent dans 6 mois ou moins (25)
+## Nettoyage – Alberta — contrats qui finissent dans 6 mois ou moins (34)
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
+| 2026-12-23 | 998151 Alberta Ltd. o/a Cleanrite Services (Medicine Hat); Bee-Clean Building Maintenance  | City of Medicine Hat | 111,960 $ | Don Borrows donbor@medicinehat.ca |
+| 2026-12-31 | Canmore Corporate Cleaning (Canmore) | Municipal District of Bighorn No. 8 | 44,484 $ | Al Hogarth al.hogarth@mdbighorn.ca |
+| 2027-03-31 | 2808483 ALBERTA LTD (Rocky Mountain House) | Forestry and Parks | 165,000 $ | Hal Jeske hal.jeske@gov.ab.ca |
+| 2027-03-31 | 2268140 Alberta ltd (Hillcrest) | Forestry and Parks | 130,000 $ | Kayode Adeyemi kayode.adeyemi@gov.ab.ca |
+| 2027-03-31 | Onsite Group Inc (Nordegg) | Forestry and Parks | 50,000 $ | Hal Jeske hal.jeske@gov.ab.ca |
+| 2027-03-31 | SKYBLUE SERVICES CORP. (Edmonton) | Forestry and Parks | 28,770 $ | Keegan Johnson Keegan.Johnson@gov.ab.ca |
+| 2027-05-28 | 1082401 Alberta Inc. o/a Graham's Carpet Cleaning (Medicine Hat) | City of Medicine Hat | 75,000 $ | Don Borrows donbor@medicinehat.ca |
+| 2027-05-31 | Dexterra (Mississauga) | Keyano College | 1,267,877 $ | Rita Lockyer-Pocsai tendering@keyano.ca |
+| 2027-06-15 | Surety Cleaning (Calgary) | Town of Banff | 219,341 $ | Cassandra Thomson submit@banff.ca |
 | 2026-12-18 | TRAUMA SCENE BIO SERVICES 2023 INC. | Public Health Agency of Canada / Agence de la santé publique du Canada | 439,940 $ | Abedi, Sayed Elias  |
 | 2026-12-21 | DEEP CLEAN MAINTENANCE LTD. | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 143,564 $ |   |
 | 2026-12-31 | NUNAVUT ARCTIC SERVICES LTD | Natural Resources Canada / Ressources naturelles Canada | 1,664,039 $ |   |
@@ -107,10 +116,11 @@
 | 2027-03-31 | École de langues ABCE inc./ ABCE Language School Inc. | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
 | 2027-04-30 | BERLITZ CANADA | Canadian Institutes of Health Research / Instituts de recherche en santé du Canada | 54,500 $ | Jeremy Chartrand  |
 
-## Nettoyage – Calgary et env. — contrats qui finissent dans 6 mois ou moins (5)
+## Nettoyage – Calgary et env. — contrats qui finissent dans 6 mois ou moins (6)
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
+| 2027-06-15 | Surety Cleaning (Calgary) | Town of Banff | 219,341 $ | Cassandra Thomson submit@banff.ca |
 | 2026-12-31 | NUNAVUT ARCTIC SERVICES LTD | Natural Resources Canada / Ressources naturelles Canada | 1,664,039 $ |   |
 | 2027-01-31 | Mina's Contracting | Parks Canada Agency (PC) | 64,470 $ | Amy Barrett Lichter amy.barrettlichter@pc.gc.ca |
 | 2027-03-31 | Everest Commercial Cleaning Services | Parks Canada Agency (PC) | 84,773 $ | Daniel Nguyen daniel.nguyen@pc.gc.ca |
