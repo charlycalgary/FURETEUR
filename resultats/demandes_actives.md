@@ -1,11 +1,11 @@
-# Fureteur — mis à jour le 2026-12-18 18:08
-**44 demandes actives** · **2 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-18 21:58
+**46 demandes actives** · **2 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (12)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [B2B SaaS Closer / LinkedIn & Cold Outreach Rep — 35%–40% High-Ticket Commission (Cybersecu](https://www.freelancer.com/projects/b2b-marketing/SaaS-Closer-LinkedIn-Cold-Outreach) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [B2B SaaS Closer / LinkedIn & Cold Outreach Rep — 35%–40% High-Ticket Commission (Cybersecu](https://www.freelancer.com/projects/b2b-marketing/SaaS-Closer-LinkedIn-Cold-Outreach) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Bilingual Call Support in Equatorial Guinea](https://www.freelancer.com/projects/account-management/Bilingual-Call-Support-Equatorial-Guinea) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Customer Relation Head](https://www.freelancer.com/projects/lead-generation/Customer-Relation-Head) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -24,10 +24,11 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
-## Nettoyage / conciergerie (8)
+## Nettoyage / conciergerie (9)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★★ | [Health Shared Services Provincial Health Corporation - Notice of Intent - Market Notice: F](https://purchasing.alberta.ca/posting/AB-2026-08248) | CanadaBuys / APC | 2027-01-05 | Lourdes Clemente / lourdes.clemente@healthsharedservices.ca |
 |  | ★★★ | [Smoky Lake County - Request for Proposal - Campground / Recreational Area Supervision & Ca](https://purchasing.alberta.ca/posting/AB-2026-08263) | CanadaBuys / APC | 2027-01-15 | Chyenne Shaw / cshaw@smokylakecounty.ab.ca / (780) 656-1592 |
 |  | ★★★ | [City of Edmonton - Negotiated Request for Proposal - 939553 Custodial Services for Standal](https://purchasing.alberta.ca/posting/AB-2026-08156) | CanadaBuys / APC | 2027-01-27 | Michelle Cloke / michelle.cloke@edmonton.ca / (780) 442-2627 |
 |  | ★★★ | [Flagstaff County - Request for Proposal - RFP2027-01 The Delivery of Janitorial Service Co](https://purchasing.alberta.ca/posting/AB-2026-08091) | CanadaBuys / APC | 2027-01-26 | Connie McArthur / cmcarthur@flagstaff.ab.ca / (780) 384-4115 |
@@ -45,14 +46,15 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (18)
+## Prise de rendez-vous (19)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Remote B2B Sales Representative (US/Europe) - Commission Only](https://www.freelancer.com/projects/b2b-marketing/Remote-Sales-Representative-Europe) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [German B2B Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/German-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Remote B2B Sales Representative (US/Europe) - Commission Only](https://www.freelancer.com/projects/b2b-marketing/Remote-Sales-Representative-Europe) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Phone Sales Rep (US/Canada/UK) - USD 150/month base + 10% recurring commission](https://www.freelancer.com/projects/cold-calling/Remote-Phone-Sales-Rep-Canada) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Commission-Based Service Sales Calls](https://www.freelancer.com/projects/sales-management/Commission-Based-Service-Sales-Calls) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [USA B2B Meetings for Bookkeeping Services](https://www.freelancer.com/projects/b2b-marketing/USA-Meetings-for-Bookkeeping-Services) | Freelancer.com |  | Soumissionner sur la page du projet |

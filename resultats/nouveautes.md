@@ -1,7 +1,7 @@
 ## 2 nouvelle(s) demande(s) active(s)
 
-### Centres d'appels
-- ★★ [B2B SaaS Closer / LinkedIn & Cold Outreach Rep — 35%–40% High-Ticket Commission (Cybersecurity / BPO Compliance)](https://www.freelancer.com/projects/b2b-marketing/SaaS-Closer-LinkedIn-Cold-Outreach) (Freelancer.com — Client Freelancer (nom non public))
+### Nettoyage / conciergerie
+- ★★★ [Health Shared Services Provincial Health Corporation - Notice of Intent - Market Notice: Food and Housekeeping Services ](https://purchasing.alberta.ca/posting/AB-2026-08248) (CanadaBuys / APC — Health Shared Services Provincial Health Corporation) — clôture **2027-01-05**
 
 ### Prise de rendez-vous
-- ★★ [Remote B2B Sales Representative (US/Europe) - Commission Only](https://www.freelancer.com/projects/b2b-marketing/Remote-Sales-Representative-Europe) (Freelancer.com — Client Freelancer (nom non public))
+- ★★ [German B2B Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/German-Appointment-Setter) (Freelancer.com — Client Freelancer (nom non public))
