@@ -1,10 +1,13 @@
-# Fureteur — mis à jour le 2026-12-18 05:22
-**38 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-18 12:45
+**42 demandes actives** · **6 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (10)
+## Centres d'appels (13)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Customer Relation Head](https://www.freelancer.com/projects/lead-generation/Customer-Relation-Head) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Drive Sales Through Cold Calling](https://www.freelancer.com/projects/cold-calling/Drive-Sales-Through-Cold-Calling) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call center agent](https://www.freelancer.com/projects/call-center/Call-center-agent-40870268) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [URGENT – Immediate Availability Required.](https://www.freelancer.com/projects/telugu-translator/URGENT-Immediate-Availability-Required) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -42,10 +45,13 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (15)
+## Prise de rendez-vous (16)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Commission-Based Service Sales Calls](https://www.freelancer.com/projects/sales-management/Commission-Based-Service-Sales-Calls) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [USA B2B Meetings for Bookkeeping Services](https://www.freelancer.com/projects/b2b-marketing/USA-Meetings-for-Bookkeeping-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Appointment Setter](https://www.freelancer.com/projects/lead-generation/Sales-Appointment-Setter-fix) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Holistic Wellness Lead Generation Specialist](https://www.freelancer.com/projects/lead-generation/Holistic-Wellness-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -59,8 +65,6 @@
 |  | ★★ | [Appointment Setter - Call US Trade Owners (100% Commission)](https://www.freelancer.com/projects/cold-calling/Appointment-Setter-Call-Trade-Owners) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Sales Closer / US, UK, EU, Australia, Middle East / 10% Commission](https://www.freelancer.com/projects/sales/Sales-Closer-Australia-Middle-East) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Missouri Healthcare Preceptor Appointment Setter](https://www.freelancer.com/projects/lead-generation/Missouri-Healthcare-Preceptor) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [India-Based LinkedIn Appointment Setter](https://www.freelancer.com/projects/lead-generation/India-Based-LinkedIn-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Sales Closer for Booking Systems and Custom Software / 10% Commission ( US, UK, EU, USA, A](https://www.freelancer.com/projects/sales-management/Sales-Closer-for-Booking-Systems) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (2)
 
