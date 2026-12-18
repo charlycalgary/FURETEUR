@@ -665,6 +665,7 @@ def apc_award(ref: str, sess) -> dict:
         "supplier": "; ".join(dict.fromkeys(names)),
         "value": amount or opp.get("actualValue") or "",
         "end": (opp.get("deliveryEndDate") or "")[:10],
+        "close": (opp.get("closeDateTime") or "")[:19],
         "start": (opp.get("deliveryStartDate") or "")[:10],
         "status": status + (f" le {award_date}" if award_date else ""),
         "cname": " ".join(x for x in (ci.get("firstName"), ci.get("lastName")) if x),
@@ -675,79 +676,132 @@ def apc_award(ref: str, sess) -> dict:
     }
 
 
-def collect_apc(cats: list[str], sess, skip_api=False) -> list[pd.DataFrame]:
-    path = download(f"{CB}/tenderNoticeComplete-avisAppelOffresComplet.csv",
-                    "cb_tenders_complete.csv", sess)
-    if not path:
-        return []
-    df = read_csv(path)
-    if df.empty:
-        return []
-    # Le numéro « AB-AAAA-NNNNN » de l'APC peut être dans le n° de référence ou de sollicitation
-    abref = pd.Series("", index=df.index)
-    for col in [x for x in (find_col(df, "referenceNumber"), find_col(df, "solicitationNumber")) if x]:
-        v = get(df, col).str.upper().str.strip()
-        abref = abref.where(abref != "", v.where(v.str.match(r"AB-\d{4}-\d+"), ""))
-    df = df.assign(_abref=abref)
-    df = df[df["_abref"] != ""]
-    ref_c = "_abref"
-    log(f"  {len(df)} avis de l'APC repris par CanadaBuys")
-    c = {
-        "title": find_col(df, "title-titre-eng", "titre"),
-        "desc": find_col(df, "tenderDescription-descriptionAppelOffres-eng", "description"),
-        "unspsc": find_col(df, "unspsc", exclude=["description"]),
-        "unspscd": find_col(df, "unspscDescription-eng"),
-        "buyer": find_col(df, "contractingEntityName-nomEntitContractante-eng",
-                          "endUserEntitiesName", "contractingEntity"),
-        "cname": find_col(df, "contactInfoName"), "cemail": find_col(df, "contactInfoEmail"),
-        "cphone": find_col(df, "contactInfoPhone"),
-        "start": find_col(df, "contractStartDate", "expectedContractStartDate"),
-        "end": find_col(df, "contractEndDate", "expectedContractEndDate"),
-        "status": find_col(df, "tenderStatus", "statut", "status"),
-    }
-    text = get(df, c["title"]) + " " + get(df, c["desc"]) + " " + get(df, c["unspscd"])
-    strong = get(df, c["title"]) + " " + get(df, c["unspscd"])
-    text, strong = text.loc[df.index], strong.loc[df.index]
-    frames = []
+# Mots cherchés directement dans l'Alberta Purchasing Connection, par catégorie
+APC_TERMS = {
+    "nettoyage": ["janitorial", "custodial", "cleaning", "caretaking"],
+    "nettoyage_calgary": ["janitorial", "custodial", "cleaning", "caretaking", "pressure washing",
+                          "window washing"],
+    "soudure": ["welding", "welder"],
+    "centres_appels": ["call centre", "call center", "contact centre", "answering service"],
+    "prise_rdv": ["appointment booking", "appointment scheduling", "virtual receptionist"],
+    "cours_francais": ["language training", "French language", "French as a second language"],
+    "tef_tcf": ["TEF", "TCF"],
+}
+
+
+def apc_search(term: str, status: str, sess, max_items: int = 600) -> list[dict]:
+    """Recherche publique de l'APC (statut OPEN ou AWARD), toutes pages."""
+    out, offset, limit = [], 0, 50
+    while offset < max_items:
+        body = {"query": term, "limit": limit, "offset": offset,
+                "filter": {"statuses": [{"value": status, "selected": True}],
+                           "postDateRange": "$$custom", "closeDateRange": "$$custom",
+                           "deliveryRegion": ""}}
+        try:
+            r = sess.post(f"{APC}/api/opportunity/search", json=body, timeout=45,
+                          headers={"Accept": "application/json"})
+            r.raise_for_status()
+            vals = r.json().get("values") or []
+        except Exception as e:  # noqa: BLE001
+            log(f"  APC recherche « {term} » ({status}) : {str(e)[:80]}")
+            break
+        out += vals
+        if len(vals) < limit:
+            break
+        offset += limit
+    return out
+
+
+def _apc_candidates(cats, status, sess):
+    """{(catégorie, référence): élément de liste} pour les avis APC qui correspondent."""
+    found = {}
+    cutoff = str((TODAY - pd.Timedelta(days=365 * 6)).date())
     for k in cats:
-        cat = CATEGORIES[k]
-        sub = df[match_mask(strong, get(df, c["unspsc"]), cat)].copy()
-        if sub.empty:
+        for term in APC_TERMS.get(k, []):
+            for v in apc_search(term, status, sess):
+                ref = str(v.get("referenceNumber") or "")
+                if not ref or (k, ref) in found:
+                    continue
+                if status == "AWARD" and str(v.get("postDateTime") or "9999")[:10] < cutoff:
+                    continue  # trop ancien pour être encore en cours
+                title = f"{v.get('title') or ''} {v.get('shortTitle') or ''}"
+                if categorize(title, [k]):
+                    found[(k, ref)] = v
+            time.sleep(0.3)
+    return found
+
+
+def _apc_details(refs, sess):
+    from concurrent.futures import ThreadPoolExecutor
+    refs = list(dict.fromkeys(refs))
+    with ThreadPoolExecutor(max_workers=6) as pool:  # 6 requêtes à la fois
+        return dict(zip(refs, pool.map(lambda r: apc_award(r, sess), refs)))
+
+
+def collect_apc(cats: list[str], sess, skip_api=False) -> list[pd.DataFrame]:
+    """Contrats ATTRIBUÉS sur l'Alberta Purchasing Connection (municipalités, écoles, santé,
+    gouvernement de l'Alberta) : gagnant, montant, dates, contact, autres soumissionnaires."""
+    cand = _apc_candidates(cats, "AWARD", sess)
+    log(f"  APC : {len(cand)} contrats attribués correspondants -> lecture des détails")
+    det = {} if skip_api else _apc_details([r for _, r in cand], sess)
+    rows = []
+    for (k, ref), v in cand.items():
+        d = det.get(ref) or {}
+        city = ville_of(" ".join([d.get("city", ""), v.get("title") or "",
+                                  v.get("contractingOrganization") or ""]))
+        if CATEGORIES[k]["scope"] == "VILLES" and not city:
             continue
-        log(f"  APC/{k} : {len(sub)} avis AB- trouvés"
-            + ("" if skip_api else " -> recherche des attributions sur l'APC"))
-        refs = list(get(sub, ref_c))
-        if skip_api:
-            extra = [{} for _ in refs]
-        else:
-            from concurrent.futures import ThreadPoolExecutor
-            with ThreadPoolExecutor(max_workers=6) as pool:  # 6 requêtes à la fois
-                extra = list(pool.map(lambda r: apc_award(r, sess), refs))
-        ex = pd.DataFrame(extra, index=sub.index).reindex(
-            columns=["supplier", "value", "end", "start", "status", "cname", "cemail", "cphone",
-                     "bidders", "city"]).fillna("")
-        cityser = None
-        if cat["scope"] == "VILLES":
-            where = city_text(sub) + " " + ex["city"].astype(str)
-            keep = where.str.contains(VILLES_RE, na=False)
-            sub, ex, where = sub[keep], ex[keep], where[keep]
-            if sub.empty:
-                continue
-            cityser = where.map(ville_of)
-        pick = lambda a, b: ex[a].where(ex[a].astype(str) != "", get(sub, c[b]))  # noqa: E731
-        supplier = ex["supplier"].where(ex["supplier"] != "",
-                                        "À vérifier sur l'APC (attribution non lue)")
+        rows.append({"k": k, "buyer": v.get("contractingOrganization") or "",
+                     "supplier": d.get("supplier") or "À vérifier sur l'APC (attribution non lue)",
+                     "title": v.get("title") or v.get("shortTitle") or "",
+                     "value": str(d.get("value") or ""), "start": d.get("start", ""),
+                     "end": d.get("end", ""), "cname": d.get("cname", ""),
+                     "cemail": d.get("cemail", ""), "cphone": d.get("cphone", ""),
+                     "region": city or "Alberta", "ref": ref,
+                     "link": f"{APC}/posting/{ref}", "typ": d.get("status", "Attribué"),
+                     "bidders": d.get("bidders", "")})
+    if not rows:
+        return []
+    df = pd.DataFrame(rows)
+    frames = []
+    for k, sub in df.groupby("k"):
+        g = lambda col: sub[col].astype(str)  # noqa: E731
         frames.append(make_records(
-            sub, k, "Alberta Purchasing Connection",
-            buyer=get(sub, c["buyer"]), supplier=supplier,
-            title=get(sub, c["title"]), value=ex["value"].astype(str),
-            start=pick("start", "start").astype(str), end=pick("end", "end").astype(str),
-            cname=pick("cname", "cname"), cemail=pick("cemail", "cemail"),
-            cphone=pick("cphone", "cphone"), region=pd.Series("Alberta", index=sub.index),
-            ref=get(sub, ref_c), link=APC + "/posting/" + get(sub, ref_c).str.upper(),
-            typ=pick("status", "status"), lang_text=text.loc[sub.index],
-            bidders=ex["bidders"].astype(str), city=cityser))
+            sub, k, "Alberta Purchasing Connection", buyer=g("buyer"), supplier=g("supplier"),
+            title=g("title"), value=g("value"), start=g("start"), end=g("end"),
+            cname=g("cname"), cemail=g("cemail"), cphone=g("cphone"), region=g("region"),
+            ref=g("ref"), link=g("link"), typ=g("typ"), lang_text=g("title"),
+            bidders=g("bidders")))
     return frames
+
+
+def collect_apc_open(cats: list[str], sess) -> pd.DataFrame:
+    """Appels d'offres OUVERTS sur l'APC, au format de l'onglet des offres ouvertes."""
+    cand = _apc_candidates(cats, "OPEN", sess)
+    det = _apc_details([r for _, r in cand], sess)
+    rows = []
+    for (k, ref), v in cand.items():
+        d = det.get(ref) or {}
+        city = ville_of(" ".join([d.get("city", ""), v.get("title") or "",
+                                  v.get("contractingOrganization") or ""]))
+        if CATEGORIES[k]["scope"] == "VILLES" and not city:
+            continue
+        close = to_date(pd.Series([v.get("closeDateTime") or d.get("close") or ""])).iloc[0]
+        if pd.notna(close) and close < TODAY:
+            continue
+        rows.append({
+            "Catégorie": CATEGORIES[k]["label"], "Donneur d'ouvrage": v.get("contractingOrganization") or "",
+            "Titre / description": (f"{v.get('title') or ''} — "
+                                    f"{str(v.get('projectDescription') or '')[:300]}").strip(" —"),
+            "Date de clôture": close, "Jours avant clôture": (close - TODAY).days if pd.notna(close) else None,
+            "Date de publication": to_date(pd.Series([v.get("postDateTime") or ""])).iloc[0],
+            "Début contrat prévu": to_date(pd.Series([d.get("start", "")])).iloc[0],
+            "Fin contrat prévue": to_date(pd.Series([d.get("end", "")])).iloc[0],
+            "Contact décideur – nom": d.get("cname", ""), "Contact – courriel": d.get("cemail", ""),
+            "Contact – téléphone": d.get("cphone", ""), "Région / province": city or "Alberta",
+            "Langue": langue(v.get("title") or "") if k == "centres_appels" else "",
+            "Référence": ref, "Lien": f"{APC}/posting/{ref}"})
+    return pd.DataFrame(rows, columns=OPEN_COLS)
 
 
 def collect_ab_solesource(cats: list[str], sess) -> list[pd.DataFrame]:
@@ -1676,6 +1730,12 @@ def main(argv=None):
         log("Source : appels d'offres ouverts (CanadaBuys)")
         try:
             open_df = collect_open(a.categories, sess)
+            if "apc" in ALL_SOURCES and "apc" not in a.sans:
+                apc_open = collect_apc_open(a.categories, sess)
+                log(f"  APC : {len(apc_open)} appels d'offres ouverts")
+                open_df = pd.concat([open_df, apc_open], ignore_index=True)
+                open_df = open_df.drop_duplicates(["Catégorie", "Référence"]).sort_values(
+                    "Date de clôture", na_position="last")
             log(f"  -> {len(open_df)} appels d'offres actifs")
             notes.append(f"ouverts : {len(open_df)} appels d'offres actifs")
         except Exception as e:  # noqa: BLE001
