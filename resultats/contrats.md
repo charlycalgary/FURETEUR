@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2026-12-18 00:56
-**29 demandes actives** · **148 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-18 01:03
+**40 demandes actives** · **19 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (11)
 
@@ -23,6 +23,26 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
+## Nettoyage / conciergerie (7)
+
+| | ★ | Demande | Source | Clôture | Contact |
+|---|---|---|---|---|---|
+| 🆕 | ★★★ | [City of Edmonton - Negotiated Request for Proposal - 939553 Custodial Services for Standal](https://purchasing.alberta.ca/posting/AB-2026-08156) | CanadaBuys / APC | 2027-01-27 | Michelle Cloke / michelle.cloke@edmonton.ca / (780) 442-2627 |
+| 🆕 | ★★★ | [Flagstaff County - Request for Proposal - RFP2027-01 The Delivery of Janitorial Service Co](https://purchasing.alberta.ca/posting/AB-2026-08091) | CanadaBuys / APC | 2027-01-26 | Connie McArthur / cmcarthur@flagstaff.ab.ca / (780) 384-4115 |
+| 🆕 | ★★★ | [East Central Alberta Catholic Separate School Division - Invitation to Bid - Request for B](https://purchasing.alberta.ca/posting/AB-2026-08024) | CanadaBuys / APC | 2027-01-08 | Mary Ann Threinen / maryann.threinen@ecacs16.ab.ca / (780) 842-3992 |
+| 🆕 | ★★★ | [Workers' Compensation Board of Alberta - Request for Proposal -  RFP 2639AM Janitorial Ser](https://purchasing.alberta.ca/posting/AB-2026-07576) | CanadaBuys / APC | 2027-01-11 | Abhishek Mahanty / abhishek.mahanty@wcb.ab.ca / (587) 936-0615 |
+| 🆕 | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
+| 🆕 | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
+| 🆕 | ★★★ | [City of Edmonton - Notice of Award - 939411 EWMC Waste Sorting and Cleaning Services — The](https://purchasing.alberta.ca/posting/AB-2025-00578) | CanadaBuys / APC |  | Ashley Ebanks / ashley.ebanks@edmonton.ca |
+
+## Nettoyage commercial et industriel – Calgary et environs (3)
+
+| | ★ | Demande | Source | Clôture | Contact |
+|---|---|---|---|---|---|
+| 🆕 | ★★★ | [Workers' Compensation Board of Alberta - Request for Proposal -  RFP 2639AM Janitorial Ser](https://purchasing.alberta.ca/posting/AB-2026-07576) | CanadaBuys / APC | 2027-01-11 | Abhishek Mahanty / abhishek.mahanty@wcb.ab.ca / (587) 936-0615 |
+| 🆕 | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
+| 🆕 | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
+
 ## Prise de rendez-vous (16)
 
 | | ★ | Demande | Source | Clôture | Contact |
@@ -44,27 +64,20 @@
 |  | ★★ | [India-Based LinkedIn Appointment Setter](https://www.freelancer.com/projects/lead-generation/India-Based-LinkedIn-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Sales Closer for Booking Systems and Custom Software / 10% Commission ( US, UK, EU, USA, A](https://www.freelancer.com/projects/sales-management/Sales-Closer-for-Booking-Systems) | Freelancer.com |  | Soumissionner sur la page du projet |
 
-## Soudure / welding (1)
+## Soudure / welding (2)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★★ | [Lakeland College - Request for Proposal - Miller Dynasty300 Autoline 208-600 welding sourc](https://purchasing.alberta.ca/posting/AB-2026-07998) | CanadaBuys / APC | 2026-12-22 | Owen Lakusta / owen.lakusta@lakelandcollege.ca / (780) 853-8819 |
 |  | ★★★ | [W6895-270580 - RFSO - High Pressure and Standard Welding — Please note that late submissio](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031753?anId=ANONYMOUS) | CanadaBuys | 2027-01-12 | Abou Ahmad, Kassan (SPAC/PSPC) (il-lui / he-him) / kassan.abouahmad@tpsgc-pwgsc.gc.ca |
 
 ## Nettoyage – Alberta — contrats qui finissent dans 6 mois ou moins (34)
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
-| 2026-12-23 | 998151 Alberta Ltd. o/a Cleanrite Services (Medicine Hat); Bee-Clean Building Maintenance  | City of Medicine Hat | 111,960 $ | Don Borrows donbor@medicinehat.ca |
-| 2026-12-31 | Canmore Corporate Cleaning (Canmore) | Municipal District of Bighorn No. 8 | 44,484 $ | Al Hogarth al.hogarth@mdbighorn.ca |
-| 2027-03-31 | 2808483 ALBERTA LTD (Rocky Mountain House) | Forestry and Parks | 165,000 $ | Hal Jeske hal.jeske@gov.ab.ca |
-| 2027-03-31 | 2268140 Alberta ltd (Hillcrest) | Forestry and Parks | 130,000 $ | Kayode Adeyemi kayode.adeyemi@gov.ab.ca |
-| 2027-03-31 | Onsite Group Inc (Nordegg) | Forestry and Parks | 50,000 $ | Hal Jeske hal.jeske@gov.ab.ca |
-| 2027-03-31 | SKYBLUE SERVICES CORP. (Edmonton) | Forestry and Parks | 28,770 $ | Keegan Johnson Keegan.Johnson@gov.ab.ca |
-| 2027-05-28 | 1082401 Alberta Inc. o/a Graham's Carpet Cleaning (Medicine Hat) | City of Medicine Hat | 75,000 $ | Don Borrows donbor@medicinehat.ca |
-| 2027-05-31 | Dexterra (Mississauga) | Keyano College | 1,267,877 $ | Rita Lockyer-Pocsai tendering@keyano.ca |
-| 2027-06-15 | Surety Cleaning (Calgary) | Town of Banff | 219,341 $ | Cassandra Thomson submit@banff.ca |
 | 2026-12-18 | TRAUMA SCENE BIO SERVICES 2023 INC. | Public Health Agency of Canada / Agence de la santé publique du Canada | 439,940 $ | Abedi, Sayed Elias  |
 | 2026-12-21 | DEEP CLEAN MAINTENANCE LTD. | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 143,564 $ |   |
+| 2026-12-23 | 998151 Alberta Ltd. o/a Cleanrite Services (Medicine Hat); Bee-Clean Building Maintenance  | City of Medicine Hat | 111,960 $ | Don Borrows donbor@medicinehat.ca |
 | 2026-12-31 | NUNAVUT ARCTIC SERVICES LTD | Natural Resources Canada / Ressources naturelles Canada | 1,664,039 $ |   |
 | 2026-12-31 | SKYBLUE SERVICES CORPORATION | Agriculture and Agri-Food Canada / Agriculture et Agroalimentaire Canada | 881,888 $ |   |
 | 2026-12-31 | MP GROUP LTD | National Research Council Canada / Conseil national de recherches Canada | 147,010 $ |   |
@@ -72,27 +85,36 @@
 | 2026-12-31 | EcoPest Inc. | National Defence / Défense nationale | 99,245 $ |   |
 | 2026-12-31 | VM CLEANING SERVICES | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 89,964 $ |   |
 | 2026-12-31 | VM CLEANING SERVICES | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 59,976 $ | Ziwa, Qyitayo  |
+| 2026-12-31 | Canmore Corporate Cleaning (Canmore) | Municipal District of Bighorn No. 8 | 44,484 $ | Al Hogarth al.hogarth@mdbighorn.ca |
 | 2027-01-31 | Royal Caretaking Supplies Inc. | Department of Public Works and Government Services (PSPC) | 0 $ | Gostev Leonard, Tanya (SPAC/PSPC) (elle-la / she-her) tanya.gostev@tpsgc-pwgsc.gc.ca |
 | 2027-01-31 | STAPLES PROFESSIONAL INC./STAPLES PROFESSIONNEL INC. | Department of Public Works and Government Services (PSPC) | 0 $ | Gostev Leonard, Tanya (SPAC/PSPC) (elle-la / she-her) tanya.gostev@tpsgc-pwgsc.gc.ca |
 | 2027-03-31 | SCOLLARD MAINTENANCE LTD. | Natural Resources Canada / Ressources naturelles Canada | 582,057 $ |   |
+| 2027-03-31 | 2808483 ALBERTA LTD (Rocky Mountain House) | Forestry and Parks | 165,000 $ | Hal Jeske hal.jeske@gov.ab.ca |
 | 2027-03-31 | DEEP CLEAN MAINTENANCE LTD. | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 151,074 $ |   |
+| 2027-03-31 | 2268140 Alberta ltd (Hillcrest) | Forestry and Parks | 130,000 $ | Kayode Adeyemi kayode.adeyemi@gov.ab.ca |
 | 2027-03-31 | OnSite Kanopy | National Defence / Défense nationale | 73,500 $ | Burry Caroline Client Services Bldg 7 Caroline.Burry@forces.gc.ca 780-840-8000 x8048  |
 | 2027-03-31 | DEEP CLEAN MAINTENANCE LTD. | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 64,260 $ | McPherson, Debbie  |
 | 2027-03-31 | Champion Furnace Cleaning Ltd | National Defence / Défense nationale | 52,500 $ | Burry Caroline Client Services Bldg 7 Caroline.Burry@forces.gc.ca 780-840-8000 x8048  |
+| 2027-03-31 | Onsite Group Inc (Nordegg) | Forestry and Parks | 50,000 $ | Hal Jeske hal.jeske@gov.ab.ca |
 | 2027-03-31 | EuroWorld Corporation | Parks Canada Agency (PC) | 44,100 $ | Ken Lacanilao kenneth.lacanilao@pc.gc.ca |
 | 2027-03-31 | ECOPEST INC. | National Defence / Défense nationale | 42,000 $ | Nolin Nicholas Coordinator SH575 Signal Hill Nicholas.Nolin@forces.gc.ca 250-363-1900 Ext   |
 | 2027-03-31 | Bee-Clean Building Maintenance Inc | National Defence / Défense nationale | 34,983 $ | Tran Lisa Administrative Services Support 2171 Thurston Drive Lisa.Tran@forces.gc.ca 343-5  |
 | 2027-03-31 | Bee-Clean Building Maintenance Inc | National Defence / Défense nationale | 29,106 $ |   |
+| 2027-03-31 | SKYBLUE SERVICES CORP. (Edmonton) | Forestry and Parks | 28,770 $ | Keegan Johnson Keegan.Johnson@gov.ab.ca |
 | 2027-03-31 | ROBIN EYE WINDOW CLEANING LTD | Public Services and Procurement Canada / Services publics et Approvisionnement Canada | 17,936 $ | Oremba, Candice  |
 | 2027-04-30 | DEEP CLEAN MAINTENANCE LTD. | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 540,288 $ |   |
 | 2027-05-01 | Envirosafe Janitorial Inc. | Department of Public Works and Government Services (PSPC) | 40,000 $ | Rabatach, Riun (SPAC/PSPC) riun.rabatach@tpsgc-pwgsc.gc.ca |
+| 2027-05-28 | 1082401 Alberta Inc. o/a Graham's Carpet Cleaning (Medicine Hat) | City of Medicine Hat | 75,000 $ | Don Borrows donbor@medicinehat.ca |
+| 2027-05-31 | Dexterra (Mississauga) | Keyano College | 1,267,877 $ | Rita Lockyer-Pocsai tendering@keyano.ca |
 | 2027-05-31 | Scollard Maintenance Limited | Department of Agriculture and Agri-Food (AAFC) | 106,092 $ | Natalie O'Neill natalie.oneill@agr.gc.ca |
 | 2027-05-31 | SCOLLARD MAINTENANCE LTD. | Agriculture and Agri-Food Canada / Agriculture et Agroalimentaire Canada | 106,092 $ | O'Neill, Natalie  |
+| 2027-06-15 | Surety Cleaning (Calgary) | Town of Banff | 219,341 $ | Cassandra Thomson submit@banff.ca |
 
-## Centres d'appels – Canada — contrats qui finissent dans 6 mois ou moins (4)
+## Centres d'appels – Canada — contrats qui finissent dans 6 mois ou moins (5)
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
+| 2027-03-01 | Gioia P Ambrette Inc. /Newcastle Communications (Bethpage); RingCentral Inc. (Belmont); Mi | Rural Municipalities of Alberta (RMA) | 25,000,000 $ | Chris Robinson rfp@sourcewell-mn.gov |
 | 2027-03-31 | SoftSim Technologies Inc. | Department of Employment and Social Development (ESDC) | 486,487 $ | Michelle Pauzé NC-Solicitations-GD@hrsdc-rhdcc.gc.ca |
 | 2027-03-31 | Bevertec CST Inc. | Department of Public Works and Government Services (PSPC) | 0 $ | Casale, Christopher (SPAC/PSPC) (il-lui / he-him) christopher.casale@tpsgc-pwgsc.gc.ca |
 | 2027-03-31 | 9053-9776 Québec Inc | Department of Public Works and Government Services (PSPC) | 0 $ | Casale, Christopher (SPAC/PSPC) (il-lui / he-him) christopher.casale@tpsgc-pwgsc.gc.ca |
@@ -120,9 +142,9 @@
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
-| 2027-06-15 | Surety Cleaning (Calgary) | Town of Banff | 219,341 $ | Cassandra Thomson submit@banff.ca |
 | 2026-12-31 | NUNAVUT ARCTIC SERVICES LTD | Natural Resources Canada / Ressources naturelles Canada | 1,664,039 $ |   |
 | 2027-01-31 | Mina's Contracting | Parks Canada Agency (PC) | 64,470 $ | Amy Barrett Lichter amy.barrettlichter@pc.gc.ca |
 | 2027-03-31 | Everest Commercial Cleaning Services | Parks Canada Agency (PC) | 84,773 $ | Daniel Nguyen daniel.nguyen@pc.gc.ca |
 | 2027-03-31 | EuroWorld Corporation | Parks Canada Agency (PC) | 44,100 $ | Ken Lacanilao kenneth.lacanilao@pc.gc.ca |
 | 2027-05-31 | Ozzard Environmental Inc. | Parks Canada Agency (PC) | 120,737 $ | Terry Imm Terry.Imm@pc.gc.ca |
+| 2027-06-15 | Surety Cleaning (Calgary) | Town of Banff | 219,341 $ | Cassandra Thomson submit@banff.ca |
