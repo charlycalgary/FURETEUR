@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2026-12-17 23:38
-**27 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-18 05:22
+**38 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (10)
 
@@ -22,6 +22,26 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
+## Nettoyage / conciergerie (7)
+
+| | ★ | Demande | Source | Clôture | Contact |
+|---|---|---|---|---|---|
+|  | ★★★ | [City of Edmonton - Negotiated Request for Proposal - 939553 Custodial Services for Standal](https://purchasing.alberta.ca/posting/AB-2026-08156) | CanadaBuys / APC | 2027-01-27 | Michelle Cloke / michelle.cloke@edmonton.ca / (780) 442-2627 |
+|  | ★★★ | [Flagstaff County - Request for Proposal - RFP2027-01 The Delivery of Janitorial Service Co](https://purchasing.alberta.ca/posting/AB-2026-08091) | CanadaBuys / APC | 2027-01-26 | Connie McArthur / cmcarthur@flagstaff.ab.ca / (780) 384-4115 |
+|  | ★★★ | [East Central Alberta Catholic Separate School Division - Invitation to Bid - Request for B](https://purchasing.alberta.ca/posting/AB-2026-08024) | CanadaBuys / APC | 2027-01-08 | Mary Ann Threinen / maryann.threinen@ecacs16.ab.ca / (780) 842-3992 |
+|  | ★★★ | [Workers' Compensation Board of Alberta - Request for Proposal -  RFP 2639AM Janitorial Ser](https://purchasing.alberta.ca/posting/AB-2026-07576) | CanadaBuys / APC | 2027-01-11 | Abhishek Mahanty / abhishek.mahanty@wcb.ab.ca / (587) 936-0615 |
+|  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
+|  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
+|  | ★★★ | [City of Edmonton - Notice of Award - 939411 EWMC Waste Sorting and Cleaning Services — The](https://purchasing.alberta.ca/posting/AB-2025-00578) | CanadaBuys / APC |  | Ashley Ebanks / ashley.ebanks@edmonton.ca |
+
+## Nettoyage commercial et industriel – Calgary et environs (3)
+
+| | ★ | Demande | Source | Clôture | Contact |
+|---|---|---|---|---|---|
+|  | ★★★ | [Workers' Compensation Board of Alberta - Request for Proposal -  RFP 2639AM Janitorial Ser](https://purchasing.alberta.ca/posting/AB-2026-07576) | CanadaBuys / APC | 2027-01-11 | Abhishek Mahanty / abhishek.mahanty@wcb.ab.ca / (587) 936-0615 |
+|  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
+|  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
+
 ## Prise de rendez-vous (15)
 
 | | ★ | Demande | Source | Clôture | Contact |
@@ -42,8 +62,9 @@
 |  | ★★ | [India-Based LinkedIn Appointment Setter](https://www.freelancer.com/projects/lead-generation/India-Based-LinkedIn-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Sales Closer for Booking Systems and Custom Software / 10% Commission ( US, UK, EU, USA, A](https://www.freelancer.com/projects/sales-management/Sales-Closer-for-Booking-Systems) | Freelancer.com |  | Soumissionner sur la page du projet |
 
-## Soudure / welding (1)
+## Soudure / welding (2)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+|  | ★★★ | [Lakeland College - Request for Proposal - Miller Dynasty300 Autoline 208-600 welding sourc](https://purchasing.alberta.ca/posting/AB-2026-07998) | CanadaBuys / APC | 2026-12-22 | Owen Lakusta / owen.lakusta@lakelandcollege.ca / (780) 853-8819 |
 |  | ★★★ | [W6895-270580 - RFSO - High Pressure and Standard Welding — Please note that late submissio](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031753?anId=ANONYMOUS) | CanadaBuys | 2027-01-12 | Abou Ahmad, Kassan (SPAC/PSPC) (il-lui / he-him) / kassan.abouahmad@tpsgc-pwgsc.gc.ca |
