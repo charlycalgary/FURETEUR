@@ -74,6 +74,8 @@ CATEGORIES = {
         ],
         "exclude": [
             r"cleaning (supplies|products|chemicals|equipment)", r"produits? (de )?nettoyage",
+            r"janitorial (products|supplies|paper|equipment)", r"paper products",
+            r"custodial (supplies|products|equipment)",
             r"dry cleaning", r"pipeline cleaning", r"sewer", r"\bpigging\b",
         ],
         "unspsc_prefixes": ["7611"],  # 7611 = Cleaning and janitorial services
