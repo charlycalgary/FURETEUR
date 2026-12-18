@@ -1,12 +1,12 @@
-# Fureteur — mis à jour le 2026-12-17 20:43
-**28 demandes actives** · **253 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-18 00:47
+**29 demandes actives** · **18 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (11)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [AI Voice Intake Agent Setup](https://www.freelancer.com/projects/ai-voice-agents/Voice-Intake-Agent-Setup) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Drive Sales Through Cold Calling](https://www.freelancer.com/projects/cold-calling/Drive-Sales-Through-Cold-Calling) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Commission Sales for SMB Services](https://www.freelancer.com/projects/lead-generation/Commission-Sales-for-SMB-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call center agent](https://www.freelancer.com/projects/call-center/Call-center-agent-40870268) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [URGENT – Immediate Availability Required.](https://www.freelancer.com/projects/telugu-translator/URGENT-Immediate-Availability-Required) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Fluent English Cold Caller — 500 Calls to Trucking Owner-Operators (US) -- 2](https://www.freelancer.com/projects/audio-services/Fluent-English-Cold-Caller-Calls-40869897) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -23,10 +23,11 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
-## Prise de rendez-vous (15)
+## Prise de rendez-vous (16)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [AI Voice Intake Agent Setup](https://www.freelancer.com/projects/ai-voice-agents/Voice-Intake-Agent-Setup) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Appointment Setter](https://www.freelancer.com/projects/lead-generation/Sales-Appointment-Setter-fix) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Holistic Wellness Lead Generation Specialist](https://www.freelancer.com/projects/lead-generation/Holistic-Wellness-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -88,47 +89,30 @@
 | 2027-03-31 | 9053-9776 Québec Inc | Department of Public Works and Government Services (PSPC) | 0 $ | Casale, Christopher (SPAC/PSPC) (il-lui / he-him) christopher.casale@tpsgc-pwgsc.gc.ca |
 | 2027-03-31 | HR Associates | Department of Public Works and Government Services (PSPC) | 0 $ | Casale, Christopher (SPAC/PSPC) (il-lui / he-him) christopher.casale@tpsgc-pwgsc.gc.ca |
 
-## Cours de français – Canada — contrats qui finissent dans 6 mois ou moins (97)
+## Cours de français – Canada — contrats qui finissent dans 6 mois ou moins (13)
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
 | 2026-12-18 | TALOS TECHNOLOGIES INC | Canadian Institutes of Health Research / Instituts de recherche en santé du Canada | 39,672 $ | Jeremy Chartrand  |
-| 2026-12-18 | FAST FORWARD FRENCH | Indigenous Services Canada / Services aux Autochtones Canada | 19,600 $ | Laberge, Vincent  |
-| 2026-12-31 | METRO SUPPLY CHAIN INC. | Public Health Agency of Canada / Agence de la santé publique du Canada | 28,544,082 $ | Jiang, Kevin  |
-| 2026-12-31 | ECOLE DE LANGUES LA CITE INC. | Statistics Canada / Statistique Canada | 245,000 $ | SHUO CHEN  |
-| 2026-12-31 | ISO LANGUES | Statistics Canada / Statistique Canada | 95,000 $ | ABBAS KHOKHAR  |
-| 2026-12-31 | TALOS TECHNOLOGIES INC. | Indigenous Services Canada / Services aux Autochtones Canada | 84,981 $ | Farighi, Rahib  |
-| 2026-12-31 | ALLIANCE FRANCAISEDU MANITOBA INC | Library and Archives Canada / Bibliothèque et Archives Canada | 80,376 $ |   |
-| 2026-12-31 | QMR STAFFING SOLUTIONS INC | Public Service Commission of Canada / Commission de la fonction publique du Canada | 51,906 $ | Angela Yang  |
-| 2026-12-31 | GRAYBRIDGE INTERNATIONAL CONSULTING | Indigenous Services Canada / Services aux Autochtones Canada | 41,895 $ | Collins, Jessica  |
-| 2026-12-31 | GRAYBRIDGE INTERNATIONAL CONSULTING | Indigenous Services Canada / Services aux Autochtones Canada | 37,735 $ | Farighi, Rahib  |
-| 2026-12-31 | GRAYBRIDGE INTERNATIONAL CONSULTING | Indigenous Services Canada / Services aux Autochtones Canada | 36,700 $ | Farighi, Rahib  |
-| 2026-12-31 | L'Alliance Francaise du Manitoba INC. | Prairies Economic Development Canada / Développement économique Canada pour les Prairies | 36,225 $ | Lee, Calvin  |
-| 2026-12-31 | GRAYBRIDGE INTERNATIONAL CONSULTING | Indigenous Services Canada / Services aux Autochtones Canada | 29,069 $ | song, yuxiao  |
-| 2026-12-31 | TALOS TECHNOLOGIES INC. | Indigenous Services Canada / Services aux Autochtones Canada | 16,500 $ | Morrissette, Ariane  |
-| 2026-12-31 | Centre de Langues de Bienne AGinlingua Aare | Global Affairs Canada / Affaires mondiales Canada | 16,293 $ | Bernier, Karine  |
-| 2026-12-31 | DELPHINE SERRANO | Health Canada / Santé Canada | 12,600 $ | Cabdulle, Saynab  |
-| 2027-01-05 | LANGUAGE RESEARCH DEVELOPMENT GROUP(LRDG)INC | Statistics Canada / Statistique Canada | 13,349 $ |   |
-| 2027-01-13 | CO-ENTREPRISE CITE-CARON MONTREAL | Indigenous Services Canada / Services aux Autochtones Canada | 45,719 $ | Bigras, Philippe  |
 | 2027-02-10 | 9541-9362 Québec inc (ACA-Prolang or Prolang) | Shared Services Canada (SSC) | 2,508,600 $ | Julie Dessureault Julie.Dessureault@ssc-spc.gc.ca |
 | 2027-02-10 | AF Joint-Venture | Shared Services Canada (SSC) | 2,508,600 $ | Julie Dessureault Julie.Dessureault@ssc-spc.gc.ca |
 | 2027-02-10 | 9541-9362 Québec inc (ACA-Prolang or Prolang) | Shared Services Canada (SSC) | 1,695,000 $ | Julie Dessureault Julie.Dessureault@ssc-spc.gc.ca |
-| 2027-03-05 | FAST FORWARD FRENCH INC. | Public Health Agency of Canada / Agence de la santé publique du Canada | 37,975 $ | Abedi, Sayed Elias  |
-| 2027-03-12 | FAST FORWARD FRENCH INC. | Health Canada / Santé Canada | 39,886 $ | McKenny, Teresa  |
-| 2027-03-29 | LANGUAGE RESEARCH DEVELOPMENT GROUP INC. | Library and Archives Canada / Bibliothèque et Archives Canada | 34,492 $ | ANNE-MARIE AUBRY  |
-| 2027-03-31 | Language Research Development GroupInc. | Global Affairs Canada / Affaires mondiales Canada | 399,330 $ | Joly, Marc-Andre  |
-| 2027-03-31 | AFL CANADA INC. | Health Canada / Santé Canada | 306,800 $ |   |
-| 2027-03-31 | Graybridge InternationalConsulting Inc. | Global Affairs Canada / Affaires mondiales Canada | 291,773 $ |   |
-| 2027-03-31 | Université Sainte-Anne | Department of Finance Canada / Ministère des Finances Canada | 276,250 $ |   |
-| 2027-03-31 | Language Research Development GroupInc. | Global Affairs Canada / Affaires mondiales Canada | 248,863 $ | Hailu-Mamo, Netsanet  |
-| 2027-03-31 | Language Research Development GroupInc. | Global Affairs Canada / Affaires mondiales Canada | 217,500 $ | Joly, Marc-Andre  |
-| 2027-03-31 | Language Research Development GroupInc. | Global Affairs Canada / Affaires mondiales Canada | 200,970 $ | Joly, Marc-Andre  |
-| 2027-03-31 | Language Research Development Group | Department of Finance Canada / Ministère des Finances Canada | 169,801 $ | Foubert, Justin  |
-| 2027-03-31 | TALOS TECHNOLOGIES INC. | Indigenous Services Canada / Services aux Autochtones Canada | 144,180 $ | Farighi, Rahib  |
-| 2027-03-31 | GRAYBRIDGE MALKAM | Indigenous Services Canada / Services aux Autochtones Canada | 128,605 $ | Elder, Rebecca  |
-| 2027-03-31 | Université Sainte-Anne | Department of Finance Canada / Ministère des Finances Canada | 121,250 $ |   |
-| 2027-03-31 | TALOS TECHNOLOGIES INC | Financial Consumer Agency of Canada / Agence de la consommation en matière financière du C | 118,000 $ |   |
-| 2027-03-31 | AFL Canada Inc. | Invest in Canada / Investir Au Canada | 101,700 $ |   |
 | 2027-03-31 | Ecole de Langues La Cité | Office of the Superintendent of Financial Institutions (OSFI) | 99,970 $ | France Emond france.emond@osfi-bsif.gc.ca |
 | 2027-03-31 | LANGUAGE RESEARCH  DEVELOPMENT GROUP | Office of the Superintendent of Financial Institutions (OSFI) | 99,960 $ | France Emond france.emond@osfi-bsif.gc.ca |
-| 2027-03-31 | ALLIANCE FRANCAISEDU MANITOBA INC | Library and Archives Canada / Bibliothèque et Archives Canada | 98,963 $ |   |
+| 2027-03-31 | AFSL Pro Inc. | Office of the Superintendent of Financial Institutions (OSFI) | 98,920 $ | France Emond france.emond@osfi-bsif.gc.ca |
+| 2027-03-31 | ABCE Language School Inc. | Office of the Superintendent of Financial Institutions (OSFI) | 98,400 $ | France Emond france.emond@osfi-bsif.gc.ca |
+| 2027-03-31 | TALOS TECHNOLOGIES INC. | Canadian Institutes of Health Research / Instituts de recherche en santé du Canada | 16,855 $ | Jimenez Roberto  |
+| 2027-03-31 | CO-ENTERPRISE CITÉ-CARON - OTTAWA | Canadian Institutes of Health Research / Instituts de recherche en santé du Canada | 10,448 $ | Jeremy Chartrand  |
+| 2027-03-31 | CARON PROFESSIONAL & LINGUISTIC TRAINING CENTRE LTD CENTRE DE FORMATION PROFESSIONNELLE ET | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
+| 2027-03-31 | École de langues ABCE inc./ ABCE Language School Inc. | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
+| 2027-04-30 | BERLITZ CANADA | Canadian Institutes of Health Research / Instituts de recherche en santé du Canada | 54,500 $ | Jeremy Chartrand  |
+
+## Nettoyage – Calgary et env. — contrats qui finissent dans 6 mois ou moins (5)
+
+| Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
+|---|---|---|---|---|
+| 2026-12-31 | NUNAVUT ARCTIC SERVICES LTD | Natural Resources Canada / Ressources naturelles Canada | 1,664,039 $ |   |
+| 2027-01-31 | Mina's Contracting | Parks Canada Agency (PC) | 64,470 $ | Amy Barrett Lichter amy.barrettlichter@pc.gc.ca |
+| 2027-03-31 | Everest Commercial Cleaning Services | Parks Canada Agency (PC) | 84,773 $ | Daniel Nguyen daniel.nguyen@pc.gc.ca |
+| 2027-03-31 | EuroWorld Corporation | Parks Canada Agency (PC) | 44,100 $ | Ken Lacanilao kenneth.lacanilao@pc.gc.ca |
+| 2027-05-31 | Ozzard Environmental Inc. | Parks Canada Agency (PC) | 120,737 $ | Terry Imm Terry.Imm@pc.gc.ca |
