@@ -589,6 +589,33 @@ def collect_proactive(cats: list[str], sess) -> list[pd.DataFrame]:
 # ---- Alberta Purchasing Connection (via avis "AB-" repris par CanadaBuys) -----
 
 APC = "https://purchasing.alberta.ca"
+_APC_LOCK = None
+_APC_LAST = [0.0]
+
+
+def apc_call(sess, method: str, url: str, **kw):
+    """Requête à l'APC avec un rythme poli (≥ 0,4 s entre deux appels) et des reprises
+    automatiques quand l'APC répond 429 (trop de requêtes)."""
+    import threading
+    global _APC_LOCK
+    if _APC_LOCK is None:
+        _APC_LOCK = threading.Lock()
+    r = None
+    for i in range(5):
+        with _APC_LOCK:
+            wait = 0.4 - (time.time() - _APC_LAST[0])
+            if wait > 0:
+                time.sleep(wait)
+            _APC_LAST[0] = time.time()
+        r = getattr(sess, method)(url, timeout=45, headers={"Accept": "application/json"}, **kw)
+        if getattr(r, "status_code", 200) != 429:
+            return r
+        try:
+            delay = float(r.headers.get("Retry-After", 0)) or 10 * (i + 1)
+        except (TypeError, ValueError, AttributeError):
+            delay = 10 * (i + 1)
+        time.sleep(min(delay, 60))
+    return r
 
 
 def _walk(obj, keys):
@@ -628,8 +655,7 @@ def apc_award(ref: str, sess) -> dict:
             data = None
     if data is None:
         try:
-            r = sess.get(f"{APC}/api/opportunity/public/{m.group(1)}/{m.group(2)}", timeout=30,
-                         headers={"Accept": "application/json"})
+            r = apc_call(sess, "get", f"{APC}/api/opportunity/public/{m.group(1)}/{m.group(2)}")
             if not r.ok:
                 return {}
             data = r.json()
@@ -698,8 +724,7 @@ def apc_search(term: str, status: str, sess, max_items: int = 600) -> list[dict]
                            "postDateRange": "$$custom", "closeDateRange": "$$custom",
                            "deliveryRegion": ""}}
         try:
-            r = sess.post(f"{APC}/api/opportunity/search", json=body, timeout=45,
-                          headers={"Accept": "application/json"})
+            r = apc_call(sess, "post", f"{APC}/api/opportunity/search", json=body)
             r.raise_for_status()
             vals = r.json().get("values") or []
         except Exception as e:  # noqa: BLE001
@@ -727,14 +752,13 @@ def _apc_candidates(cats, status, sess):
                 title = f"{v.get('title') or ''} {v.get('shortTitle') or ''}"
                 if categorize(title, [k]):
                     found[(k, ref)] = v
-            time.sleep(0.3)
     return found
 
 
 def _apc_details(refs, sess):
     from concurrent.futures import ThreadPoolExecutor
     refs = list(dict.fromkeys(refs))
-    with ThreadPoolExecutor(max_workers=6) as pool:  # 6 requêtes à la fois
+    with ThreadPoolExecutor(max_workers=2) as pool:  # rythme limité par apc_call
         return dict(zip(refs, pool.map(lambda r: apc_award(r, sess), refs)))
 
 
