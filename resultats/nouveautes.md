@@ -1,11 +1,15 @@
-## 6 nouvelle(s) demande(s) active(s)
+## 4 nouvelle(s) demande(s) active(s)
 
 ### Centres d'appels
-- ★★ [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) (Freelancer.com — Client Freelancer (nom non public))
-- ★★ [Customer Relation Head](https://www.freelancer.com/projects/lead-generation/Customer-Relation-Head) (Freelancer.com — Client Freelancer (nom non public))
-- ★★ [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) (Freelancer.com — Client Freelancer (nom non public))
+- ★★ [Bilingual Call Support in Equatorial Guinea](https://www.freelancer.com/projects/account-management/Bilingual-Call-Support-Equatorial-Guinea) (Freelancer.com — Client Freelancer (nom non public))
+
+### Nettoyage / conciergerie
+- ★★★ [Smoky Lake County - Request for Proposal - Campground / Recreational Area Supervision & Caretaking Services — Smoky Lake](https://purchasing.alberta.ca/posting/AB-2026-08263) (CanadaBuys / APC — Smoky Lake County) — clôture **2027-01-15**
 
 ### Prise de rendez-vous
-- ★★★ [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) (Freelancer.com — Client Freelancer (nom non public))
-- ★★ [Commission-Based Service Sales Calls](https://www.freelancer.com/projects/sales-management/Commission-Based-Service-Sales-Calls) (Freelancer.com — Client Freelancer (nom non public))
-- ★★ [USA B2B Meetings for Bookkeeping Services](https://www.freelancer.com/projects/b2b-marketing/USA-Meetings-for-Bookkeeping-Services) (Freelancer.com — Client Freelancer (nom non public))
+- ★★★ [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) (Freelancer.com — Client Freelancer (nom non public))
+- ★★ [Remote Phone Sales Rep (US/Canada/UK) - USD 150/month base + 10% recurring commission](https://www.freelancer.com/projects/cold-calling/Remote-Phone-Sales-Rep-Canada) (Freelancer.com — Client Freelancer (nom non public))
+
+## Cours de français – Canada : 2 contrat(s) ajouté(s) aux données
+- fin **2026-01-09** — ECOLE DE LANGUES LA CITE INC ← Department of Public Works and Government Services (PSPC) — 0 $ — AMD 001- LA CITÉ- Second Official Language Education and Training services (SOLET) Stream 
+- fin **2027-02-10** — 9541-9362 Québec inc (ACA-Prolang or Prolang) ← Shared Services Canada (SSC) — 2,508,600 $ — French Language Training — French as Second Language (ESL) Training for Shared Services Ca
