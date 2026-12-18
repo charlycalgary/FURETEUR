@@ -6,6 +6,7 @@ Trouve les contrats publics attribués et les appels d'offres ouverts pour :
 |---|---|
 | Nettoyage / conciergerie (janitorial, custodial, entretien ménager) | Alberta |
 | Soudure / welding (services et équipements) | Alberta |
+| Nettoyage commercial et industriel (janitorial, caretaking, lavage à pression, vitres, tapis, planchers) | Calgary, Airdrie, Okotoks, Banff, Canmore, Strathmore |
 | Centres d'appels / de contact (anglophone, francophone, bilingue) | Tout le Canada |
 | Prise de rendez-vous (appointment setting, réceptionniste virtuelle) | Tout le Canada |
 | Cours de français (FSL, francisation, tutorat) | Tout le Canada |

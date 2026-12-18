@@ -172,6 +172,54 @@ CATEGORIES["soudure"].update({
 })
 
 # Une publication privée n'est retenue que si elle exprime une demande (cherche, besoin, etc.)
+# Nettoyage commercial et industriel dans la région de Calgary
+VILLES = ["Calgary", "Airdrie", "Okotoks", "Banff", "Canmore", "Strathmore"]
+VILLES_RE = re.compile(r"\b(" + "|".join(VILLES) + r")\b", re.I)
+# Codes postaux (3 premiers caractères) de ces villes, pour les données sans lieu de livraison
+VILLES_POSTAL = {"T2": "Calgary", "T3": "Calgary", "T4B": "Airdrie", "T1S": "Okotoks",
+                 "T1L": "Banff", "T1W": "Canmore", "T1P": "Strathmore"}
+CATEGORIES["nettoyage_calgary"] = {
+    "label": "Nettoyage commercial et industriel – Calgary et environs",
+    "scope": "VILLES",
+    "keywords": CATEGORIES["nettoyage"]["keywords"] + [
+        r"caretak", r"industrial cleaning", r"facility cleaning", r"pressure washing",
+        r"power washing", r"window (cleaning|washing)", r"carpet cleaning", r"floor (care|cleaning)",
+        r"post.construction clean", r"duct cleaning", r"hydro.?vac", r"sanitation services",
+        r"nettoyage industriel", r"entretien des (immeubles|batiments|locaux)",
+    ],
+    "exclude": CATEGORIES["nettoyage"]["exclude"] + [r"street sweeping equipment"],
+    "unspsc_prefixes": ["7611", "7612"],
+    "search": ['"commercial cleaning"', 'janitorial', '"office cleaning"', '"industrial cleaning"',
+               '"cleaning company"', '"cleaning service"'],
+    "subreddits": ["Calgary", "Airdrie", "Okotoks", "Banff", "Canmore", "alberta"],
+}
+for _w in (r"caretak", r"facility cleaning"):
+    CATEGORIES["nettoyage"]["keywords"].append(_w)
+
+
+def city_text(df: pd.DataFrame) -> pd.Series:
+    """Texte des colonnes qui décrivent un lieu (ville, adresse, région, organisme, titre)."""
+    keys = ("city", "ville", "address", "adresse", "region", "entity", "entite", "title", "titre",
+            "organization", "organisation")
+    cols = [c for c in df.columns if any(k in ncol(c) for k in keys)]
+    if not cols:
+        return pd.Series("", index=df.index)
+    return df[cols].fillna("").astype(str).agg(" ".join, axis=1)
+
+
+def ville_of(text) -> str:
+    m = VILLES_RE.search(str(text or ""))
+    return m.group(1).capitalize() if m else ""
+
+
+def postal_ville(code) -> str:
+    c = re.sub(r"\s", "", str(code or "")).upper()
+    for pre in sorted(VILLES_POSTAL, key=len, reverse=True):
+        if c.startswith(pre):
+            return VILLES_POSTAL[pre]
+    return ""
+
+
 # Projets de développement logiciel ou d'audio : ce ne sont pas des demandes de SERVICE
 DEV_EXCLUDE = [
     r"\b(app|apps|application|website|web ?site|landing page|saas|software|bot|chatbot|"
@@ -201,6 +249,7 @@ warnings.filterwarnings("ignore", message="This pattern is interpreted as a regu
 
 REC_COLS = [
     "Nouveau", "Catégorie", "Source", "Donneur d'ouvrage", "Adjudicataire (gagnant)",
+    "Autres soumissionnaires",
     "Titre / description", "Valeur ($)", "Date début", "Date fin", "Jours restants",
     "Contact décideur – nom", "Contact – courriel", "Contact – téléphone",
     "Région / province", "Langue", "Type", "Référence", "Lien",
@@ -391,13 +440,15 @@ CB = "https://canadabuys.canada.ca/opendata/pub"
 
 
 def make_records(df, cat_key, source, *, buyer, supplier, title, value, start, end,
-                 cname, cemail, cphone, region, ref, link, typ=None, lang_text=None):
+                 cname, cemail, cphone, region, ref, link, typ=None, lang_text=None,
+                 bidders=None, city=None):
     cat = CATEGORIES[cat_key]
     out = pd.DataFrame({
         "Catégorie": cat["label"],
         "Source": source,
         "Donneur d'ouvrage": buyer,
         "Adjudicataire (gagnant)": supplier,
+        "Autres soumissionnaires": bidders if bidders is not None else "",
         "Titre / description": title.str.slice(0, 500),
         "Valeur ($)": to_money(value) if value is not None else None,
         "Date début": to_date(start) if start is not None else pd.NaT,
@@ -405,7 +456,7 @@ def make_records(df, cat_key, source, *, buyer, supplier, title, value, start, e
         "Contact décideur – nom": cname,
         "Contact – courriel": cemail,
         "Contact – téléphone": cphone,
-        "Région / province": region,
+        "Région / province": (city.where(city != "", region) if (city is not None) else region),
         "Langue": (lang_text.map(langue) if (lang_text is not None and cat_key == "centres_appels")
                    else ""),
         "Type": typ if typ is not None else "",
@@ -471,6 +522,8 @@ def collect_canadabuys(kind: str, cats: list[str], years: int, sess) -> list[pd.
             m = match_mask(strong, get(df, c["unspsc"]), cat)
             if cat["scope"] == "AB":
                 m &= is_alberta(get(df, c["region"]))
+            elif cat["scope"] == "VILLES":
+                m &= city_text(df).str.contains(VILLES_RE, na=False)
             sub = df[m]
             if sub.empty:
                 continue
@@ -480,7 +533,8 @@ def collect_canadabuys(kind: str, cats: list[str], years: int, sess) -> list[pd.
                 title=(g("title") + " — " + g("desc")).str.strip(" —"), value=g("value"),
                 start=g("start"), end=g("end"), cname=g("cname"), cemail=g("cemail"),
                 cphone=g("cphone"), region=g("region"), ref=g("ref"), link=g("link"),
-                typ=g("cat"), lang_text=text.loc[sub.index]))
+                typ=g("cat"), lang_text=text.loc[sub.index],
+                city=(city_text(sub).map(ville_of) if cat["scope"] == "VILLES" else None)))
     return frames
 
 
@@ -510,12 +564,16 @@ def collect_proactive(cats: list[str], sess) -> list[pd.DataFrame]:
             m = match_mask(text, None, cat)
             if cat["scope"] == "AB":  # pas de lieu de livraison : code postal du fournisseur
                 m &= get(chunk, "vendor_postal_code").str.upper().str.startswith("T")
+            elif cat["scope"] == "VILLES":
+                m &= get(chunk, "vendor_postal_code").map(postal_ville) != ""
             sub = chunk[m]
             if sub.empty:
                 continue
             g = lambda col: get(sub, col)  # noqa: E731
             region = g("vendor_postal_code").where(g("vendor_postal_code") == "",
                                                    "Fournisseur " + g("vendor_postal_code"))
+            if cat["scope"] == "VILLES":
+                region = "Fournisseur à " + g("vendor_postal_code").map(postal_ville)
             frames.append(make_records(
                 sub, k, "Divulgation proactive (> 10 k$)",
                 buyer=g("owner_org_title"), supplier=g("vendor_name"),
@@ -552,53 +610,68 @@ def _walk(obj, keys):
 
 
 def apc_award(ref: str, sess) -> dict:
-    """Interroge l'APC pour un avis AB-AAAA-NNNNN ; retourne gagnant/montant/dates si dispo."""
-    m = re.match(r"AB-(\d{4})-(\d+)", ref.upper())
+    """Interroge l'APC pour un avis AB-AAAA-NNNNN : gagnant, montant, dates, contact,
+    autres soumissionnaires et ville."""
+    m = re.match(r"AB-(\d{4})-(\d+)", str(ref).upper())
     if not m:
         return {}
-    cache = CACHE / "apc" / f"{ref.upper()}.json"
+    cache = CACHE / "apc" / f"{m.group(0)}.json"
     data = None
     if cache.exists():
-        data = json.loads(cache.read_text())
-        final = bool((data.get("opportunity", data) or {}).get("awards"))
-        if not final and time.time() - cache.stat().st_mtime > 86400:
+        try:
+            data = json.loads(cache.read_text())
+        except ValueError:
+            data = None
+        # Une attribution publiée ne change plus ; sinon on revérifie après 24 h
+        if data is not None and not data.get("awards") and \
+                time.time() - cache.stat().st_mtime > 86400:
             data = None
     if data is None:
         try:
             r = sess.get(f"{APC}/api/opportunity/public/{m.group(1)}/{m.group(2)}", timeout=30,
                          headers={"Accept": "application/json"})
-            if r.ok:
-                data = r.json()
-                cache.parent.mkdir(parents=True, exist_ok=True)
-                cache.write_text(json.dumps(data))
+            if not r.ok:
+                return {}
+            data = r.json()
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            cache.write_text(json.dumps(data))
         except Exception:  # noqa: BLE001
             return {}
-    if not data:
-        return {}
-    post = data.get("opportunity", data) if isinstance(data, dict) else {}
-    awards = post.get("awards") or []
-    suppliers, amount = [], 0.0
+    opp = data.get("opportunity") or {}
+    awards = data.get("awards") or opp.get("awards") or []
+    names, amount, award_date = [], 0.0, ""
     for a in awards:
-        n = _walk(a, ["businessname", "business_name", "suppliername", "supplier_name", "name"])
+        n = a.get("alternativeSupplierDisplayName") or a.get("operatingOrTradeName") or ""
+        city = (a.get("address") or {}).get("city") or ""
         if n:
-            suppliers.append(str(n))
-        v = _walk(a, ["amount", "value"])
+            names.append(f"{n} ({city})" if city else n)
         try:
-            amount += float(v)
+            amount += float(a.get("amount") or 0)
         except (TypeError, ValueError):
             pass
-    contact = post.get("contact") or {}
+        award_date = award_date or (a.get("awardDate") or "")[:10]
+    winners = {x.split(" (")[0] for x in names}
+    bidders = [b.get("alternativeSupplierDisplayName") or b.get("operatingOrTradeName") or ""
+               for b in (data.get("bidders") or [])]
+    others = [b for b in dict.fromkeys(bidders) if b and b not in winners]
+    ci = opp.get("contactInformation") or {}
+    addr = (data.get("contractingEntityContactInformation") or {}).get("addresses") or []
+    cities = " ".join([opp.get("regionOfDelivery") or "", ci.get("city") or ""] +
+                      [x.get("city") or "" for x in addr])
+    status = {"AWARD": "Attribué", "OPEN": "Ouvert", "CLOSED": "Fermé", "EVALUATION": "Évaluation",
+              "CANCELLED": "Annulé", "UNAWARDABLE": "Non attribuable", "EXPIRED": "Expiré",
+              "SELECTION": "Sélection"}.get(opp.get("statusCode") or "", opp.get("statusCode") or "")
     return {
-        "supplier": "; ".join(dict.fromkeys(suppliers)),
-        "value": amount or post.get("actualValue") or post.get("actual_value") or "",
-        "end": post.get("deliveryEndDate") or post.get("delivery_end_date") or "",
-        "start": post.get("deliveryStartDate") or post.get("delivery_start_date") or "",
-        "status": post.get("status") or "",
-        "cname": " ".join(str(contact.get(k, "")) for k in
-                          ("firstName", "lastName", "first_name", "last_name")).strip()
-        or contact.get("title", ""),
-        "cemail": contact.get("email", "") or "",
-        "cphone": contact.get("phone", "") or contact.get("phoneNumber", "") or "",
+        "supplier": "; ".join(dict.fromkeys(names)),
+        "value": amount or opp.get("actualValue") or "",
+        "end": (opp.get("deliveryEndDate") or "")[:10],
+        "start": (opp.get("deliveryStartDate") or "")[:10],
+        "status": status + (f" le {award_date}" if award_date else ""),
+        "cname": " ".join(x for x in (ci.get("firstName"), ci.get("lastName")) if x),
+        "cemail": ci.get("emailAddress") or "",
+        "cphone": ci.get("phoneNumber") or "",
+        "bidders": ", ".join(others),
+        "city": cities,
     }
 
 
@@ -608,10 +681,17 @@ def collect_apc(cats: list[str], sess, skip_api=False) -> list[pd.DataFrame]:
     if not path:
         return []
     df = read_csv(path)
-    ref_c = find_col(df, "referenceNumber")
-    if df.empty or ref_c is None:
+    if df.empty:
         return []
-    df = df[get(df, ref_c).str.upper().str.startswith("AB-")]
+    # Le numéro « AB-AAAA-NNNNN » de l'APC peut être dans le n° de référence ou de sollicitation
+    abref = pd.Series("", index=df.index)
+    for col in [x for x in (find_col(df, "referenceNumber"), find_col(df, "solicitationNumber")) if x]:
+        v = get(df, col).str.upper().str.strip()
+        abref = abref.where(abref != "", v.where(v.str.match(r"AB-\d{4}-\d+"), ""))
+    df = df.assign(_abref=abref)
+    df = df[df["_abref"] != ""]
+    ref_c = "_abref"
+    log(f"  {len(df)} avis de l'APC repris par CanadaBuys")
     c = {
         "title": find_col(df, "title-titre-eng", "titre"),
         "desc": find_col(df, "tenderDescription-descriptionAppelOffres-eng", "description"),
@@ -627,6 +707,7 @@ def collect_apc(cats: list[str], sess, skip_api=False) -> list[pd.DataFrame]:
     }
     text = get(df, c["title"]) + " " + get(df, c["desc"]) + " " + get(df, c["unspscd"])
     strong = get(df, c["title"]) + " " + get(df, c["unspscd"])
+    text, strong = text.loc[df.index], strong.loc[df.index]
     frames = []
     for k in cats:
         cat = CATEGORIES[k]
@@ -643,8 +724,16 @@ def collect_apc(cats: list[str], sess, skip_api=False) -> list[pd.DataFrame]:
             with ThreadPoolExecutor(max_workers=6) as pool:  # 6 requêtes à la fois
                 extra = list(pool.map(lambda r: apc_award(r, sess), refs))
         ex = pd.DataFrame(extra, index=sub.index).reindex(
-            columns=["supplier", "value", "end", "start", "status", "cname", "cemail", "cphone"]
-        ).fillna("")
+            columns=["supplier", "value", "end", "start", "status", "cname", "cemail", "cphone",
+                     "bidders", "city"]).fillna("")
+        cityser = None
+        if cat["scope"] == "VILLES":
+            where = city_text(sub) + " " + ex["city"].astype(str)
+            keep = where.str.contains(VILLES_RE, na=False)
+            sub, ex, where = sub[keep], ex[keep], where[keep]
+            if sub.empty:
+                continue
+            cityser = where.map(ville_of)
         pick = lambda a, b: ex[a].where(ex[a].astype(str) != "", get(sub, c[b]))  # noqa: E731
         supplier = ex["supplier"].where(ex["supplier"] != "",
                                         "À vérifier sur l'APC (attribution non lue)")
@@ -656,7 +745,8 @@ def collect_apc(cats: list[str], sess, skip_api=False) -> list[pd.DataFrame]:
             cname=pick("cname", "cname"), cemail=pick("cemail", "cemail"),
             cphone=pick("cphone", "cphone"), region=pd.Series("Alberta", index=sub.index),
             ref=get(sub, ref_c), link=APC + "/posting/" + get(sub, ref_c).str.upper(),
-            typ=pick("status", "status"), lang_text=text.loc[sub.index]))
+            typ=pick("status", "status"), lang_text=text.loc[sub.index],
+            bidders=ex["bidders"].astype(str), city=cityser))
     return frames
 
 
@@ -681,9 +771,10 @@ def collect_ab_solesource(cats: list[str], sess) -> list[pd.DataFrame]:
     frames = []
     text = get(df, c["desc"])
     for k in cats:
-        if CATEGORIES[k]["scope"] not in ("AB", "CA"):
-            continue
-        sub = df[match_mask(text, None, CATEGORIES[k])]
+        mk = match_mask(text, None, CATEGORIES[k])
+        if CATEGORIES[k]["scope"] == "VILLES":
+            mk &= get(df, c["city"]).str.contains(VILLES_RE, na=False)
+        sub = df[mk]
         if sub.empty:
             continue
         g = lambda key: get(sub, c[key])  # noqa: E731
@@ -857,6 +948,12 @@ def collect_open(cats: list[str], sess) -> pd.DataFrame:
     # description (qui mentionne souvent « nettoyage » ou « centre d'appels » en passant).
     strong = get(df, c["title"]) + " " + get(df, c["unspscd"]) + " " + get(df, c["gsind"])
     ref = get(df, c["ref"])
+    sol_c = find_col(df, "solicitationNumber")
+    if sol_c:  # les avis de l'APC portent leur n° « AB-… » comme n° de sollicitation
+        sol = get(df, sol_c).str.upper().str.strip()
+        ref = ref.where(~sol.str.match(r"AB-\d{4}-\d+"), sol)
+    df = df.assign(_ref=ref)
+    c["ref"] = "_ref"
     region = get(df, c["region"])
     region = region.where(~(ref.str.upper().str.startswith("AB-") & (region == "")), "Alberta")
     out = []
@@ -865,6 +962,8 @@ def collect_open(cats: list[str], sess) -> pd.DataFrame:
         m = match_mask(strong, get(df, c["unspsc"]), cat)
         if cat["scope"] == "AB":
             m &= is_alberta(region) | ref.str.upper().str.startswith("AB-")
+        elif cat["scope"] == "VILLES":
+            m &= city_text(df).str.contains(VILLES_RE, na=False)
         sub = df[m]
         if sub.empty:
             continue
@@ -882,7 +981,8 @@ def collect_open(cats: list[str], sess) -> pd.DataFrame:
             "Date de publication": to_date(g("pub")), "Début contrat prévu": to_date(g("start")),
             "Fin contrat prévue": to_date(g("end")), "Contact décideur – nom": g("cname"),
             "Contact – courriel": g("cemail"), "Contact – téléphone": g("cphone"),
-            "Région / province": region.loc[sub.index],
+            "Région / province": (city_text(sub).map(ville_of) if cat["scope"] == "VILLES"
+                                  else region.loc[sub.index]),
             "Langue": text.loc[sub.index].map(langue) if k == "centres_appels" else "",
             "Référence": g("ref"), "Lien": link,
         }, index=sub.index))
@@ -1407,7 +1507,7 @@ def write_excel(results: dict[str, pd.DataFrame], out: Path, notes: list[str],
     from openpyxl.utils import get_column_letter
 
     widths = {"Catégorie": 18, "Source": 26, "Donneur d'ouvrage": 34,
-              "Adjudicataire (gagnant)": 34, "Titre / description": 60, "Valeur ($)": 15,
+              "Adjudicataire (gagnant)": 34, "Autres soumissionnaires": 34, "Titre / description": 60, "Valeur ($)": 15,
               "Date début": 12, "Date fin": 12, "Jours restants": 10,
               "Contact décideur – nom": 26, "Contact – courriel": 30, "Contact – téléphone": 18,
               "Région / province": 20, "Langue": 18, "Type": 14, "Référence": 22, "Lien": 40}
@@ -1612,8 +1712,9 @@ def main(argv=None):
                  "centres_appels": "Centres d'appels – Canada",
                  "prise_rdv": "Prise de RDV – Canada",
                  "cours_francais": "Cours de français – Canada",
-                 "tef_tcf": "TEF-TCF – Canada"}.get(k, k)
-        if CATEGORIES[k]["scope"] == "CA" and k != "centres_appels":
+                 "tef_tcf": "TEF-TCF – Canada",
+                 "nettoyage_calgary": "Nettoyage – Calgary et env."}.get(k, k)
+        if CATEGORIES[k]["scope"] == "CA" and k != "centres_appels" and "Canada" not in sheet:
             sheet = sheet.replace("Alberta", "Canada")
         if not a.rapide:
             results[sheet[:31]] = allr[allr["Catégorie"] == lab]
