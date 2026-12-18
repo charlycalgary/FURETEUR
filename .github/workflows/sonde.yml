@@ -1,0 +1,8 @@
+name: Sonde APC (temporaire)
+on: workflow_dispatch
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python outils/sonde_apc.py
