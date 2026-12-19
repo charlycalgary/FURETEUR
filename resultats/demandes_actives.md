@@ -1,7 +1,7 @@
-# Fureteur — mis à jour le 2026-12-19 17:40
-**46 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-19 21:17
+**43 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (10)
+## Centres d'appels (8)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -10,11 +10,9 @@
 |  | ★★ | [Bilingual Call Support in Equatorial Guinea](https://www.freelancer.com/projects/account-management/Bilingual-Call-Support-Equatorial-Guinea) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Drive Sales Through Cold Calling](https://www.freelancer.com/projects/cold-calling/Drive-Sales-Through-Cold-Calling) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [India Virtual Assistants & Customer Support 2](https://www.freelancer.com/projects/data-entry/India-Virtual-Assistants-Customer) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [English Customer Support Agents Needed/Pakistan only](https://www.freelancer.com/projects/customer-service/English-Customer-Support-Agents-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [U.S. B2B Appointment Setting Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setting-Calls) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Appointment Setter for Sales Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setter-for-Sales-Calls-40866444) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (1)
 
@@ -44,10 +42,11 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (21)
+## Prise de rendez-vous (20)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Cold Caller for Design Studio Leads](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Design-Studio) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -67,8 +66,6 @@
 |  | ★★ | [Solar Appointment Setter & Zoom Closer](https://www.freelancer.com/projects/zoom/Solar-Appointment-Setter-Zoom-Closer) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [U.S.-Based B2B Appointment Setter – Commission-Based - Dental Software / Paid Training / L](https://www.freelancer.com/projects/appointment-setting/Based-Appointment-Setter-Commission) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [U.S. B2B Appointment Setting Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setting-Calls) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Appointment Setter for Sales Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setter-for-Sales-Calls-40866444) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Appointment Setter - Call US Trade Owners (100% Commission)](https://www.freelancer.com/projects/cold-calling/Appointment-Setter-Call-Trade-Owners) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (2)
 
