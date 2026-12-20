@@ -1,7 +1,7 @@
-# Fureteur — mis à jour le 2026-12-20 16:09
-**43 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-20 20:05
+**46 demandes actives** · **4 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (9)
+## Centres d'appels (8)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -12,7 +12,6 @@
 |  | ★★ | [Bilingual Call Support in Equatorial Guinea](https://www.freelancer.com/projects/account-management/Bilingual-Call-Support-Equatorial-Guinea) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [India Virtual Assistants & Customer Support 2](https://www.freelancer.com/projects/data-entry/India-Virtual-Assistants-Customer) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [English Customer Support Agents Needed/Pakistan only](https://www.freelancer.com/projects/customer-service/English-Customer-Support-Agents-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (1)
@@ -43,10 +42,14 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (19)
+## Prise de rendez-vous (23)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Facebook and Instagram Ads Setup for Local Dental Clinic](https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Ads-Setup-for) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Cold Calling VA for Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Calling-for-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Grok Appointment Automation Training](https://www.freelancer.com/projects/automation/Grok-Appointment-Automation-Training) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Commission-Only Field Appointment Setter - Bengaluru Clinics](https://www.freelancer.com/projects/sales/Commission-Only-Field-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
