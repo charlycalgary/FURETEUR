@@ -1,22 +1,19 @@
-# Fureteur — mis à jour le 2026-12-19 15:44
-**49 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-20 15:57
+**43 demandes actives** · **2 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (12)
+## Centres d'appels (9)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-|  | ★★ | [USA/Canada Call Center Account Setup](https://www.freelancer.com/projects/call-center/USA-Canada-Call-Center-Account) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Need 50K Verified B2B Leads from USA – Multiple Industries](https://www.freelancer.com/projects/lead-generation/Need-Verified-Leads-from-USA) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dialpad Call Routing Diagnosis](https://www.freelancer.com/projects/troubleshooting/Dialpad-Call-Routing-Diagnosis) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B SaaS Closer / LinkedIn & Cold Outreach Rep — 35%–40% High-Ticket Commission (Cybersecu](https://www.freelancer.com/projects/b2b-marketing/SaaS-Closer-LinkedIn-Cold-Outreach) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Bilingual Call Support in Equatorial Guinea](https://www.freelancer.com/projects/account-management/Bilingual-Call-Support-Equatorial-Guinea) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [AI Voice Intake Agent Setup](https://www.freelancer.com/projects/ai-voice-agents/Voice-Intake-Agent-Setup) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Drive Sales Through Cold Calling](https://www.freelancer.com/projects/cold-calling/Drive-Sales-Through-Cold-Calling) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [India Virtual Assistants & Customer Support 2](https://www.freelancer.com/projects/data-entry/India-Virtual-Assistants-Customer) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [English Customer Support Agents Needed/Pakistan only](https://www.freelancer.com/projects/customer-service/English-Customer-Support-Agents-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [U.S. B2B Appointment Setting Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setting-Calls) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Appointment Setter for Sales Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setter-for-Sales-Calls-40866444) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (1)
 
@@ -46,13 +43,15 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (22)
+## Prise de rendez-vous (19)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Commission-only appointment setter for small business owners (remote)](https://www.freelancer.com/projects/telemarketing/Commission-only-appointment-setter-small) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Cold Caller for Design Studio Leads](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Design-Studio) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Referral Outreach Virtual Assistant](https://www.freelancer.com/projects/crm/Referral-Outreach-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Ayurvedic & Acupuncture Ad Campaign](https://www.freelancer.com/projects/advertising/Ayurvedic-Acupuncture-Campaign) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Cold Caller for Canadian Businesses](https://www.freelancer.com/projects/cold-calling/Remote-Cold-Caller-for-Canadian) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -61,17 +60,12 @@
 |  | ★★ | [Remote B2B Sales Representative (US/Europe) - Commission Only](https://www.freelancer.com/projects/b2b-marketing/Remote-Sales-Representative-Europe) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Phone Sales Rep (US/Canada/UK) - USD 150/month base + 10% recurring commission](https://www.freelancer.com/projects/cold-calling/Remote-Phone-Sales-Rep-Canada) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Commission-Based Service Sales Calls](https://www.freelancer.com/projects/sales-management/Commission-Based-Service-Sales-Calls) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [AI Voice Intake Agent Setup](https://www.freelancer.com/projects/ai-voice-agents/Voice-Intake-Agent-Setup) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [USA B2B Meetings for Bookkeeping Services](https://www.freelancer.com/projects/b2b-marketing/USA-Meetings-for-Bookkeeping-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Appointment Setter](https://www.freelancer.com/projects/lead-generation/Sales-Appointment-Setter-fix) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Holistic Wellness Lead Generation Specialist](https://www.freelancer.com/projects/lead-generation/Holistic-Wellness-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Client Acquisition Partners Needed](https://www.freelancer.com/projects/b2b-marketing/Client-Acquisition-Partners-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Athlete/ Executive Development Client Acquisition Partner](https://www.freelancer.com/projects/business-development/Athlete-Executive-Development-Client) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Appointment Setter Partnership](https://www.freelancer.com/projects/appointment-setting/Appointment-Setter-Partnership) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Solar Appointment Setter & Zoom Closer](https://www.freelancer.com/projects/zoom/Solar-Appointment-Setter-Zoom-Closer) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [U.S.-Based B2B Appointment Setter – Commission-Based - Dental Software / Paid Training / L](https://www.freelancer.com/projects/appointment-setting/Based-Appointment-Setter-Commission) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [U.S. B2B Appointment Setting Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setting-Calls) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Appointment Setter for Sales Calls](https://www.freelancer.com/projects/appointment-setting/Appointment-Setter-for-Sales-Calls-40866444) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Appointment Setter - Call US Trade Owners (100% Commission)](https://www.freelancer.com/projects/cold-calling/Appointment-Setter-Call-Trade-Owners) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (2)
 
