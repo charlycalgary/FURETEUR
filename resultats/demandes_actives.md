@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-20 04:59
-**41 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-20 10:50
+**41 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (7)
+## Centres d'appels (8)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Need 50K Verified B2B Leads from USA – Multiple Industries](https://www.freelancer.com/projects/lead-generation/Need-Verified-Leads-from-USA) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dialpad Call Routing Diagnosis](https://www.freelancer.com/projects/troubleshooting/Dialpad-Call-Routing-Diagnosis) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B SaaS Closer / LinkedIn & Cold Outreach Rep — 35%–40% High-Ticket Commission (Cybersecu](https://www.freelancer.com/projects/b2b-marketing/SaaS-Closer-LinkedIn-Cold-Outreach) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Bilingual Call Support in Equatorial Guinea](https://www.freelancer.com/projects/account-management/Bilingual-Call-Support-Equatorial-Guinea) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -41,7 +42,7 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (19)
+## Prise de rendez-vous (18)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -63,7 +64,6 @@
 |  | ★★ | [Athlete/ Executive Development Client Acquisition Partner](https://www.freelancer.com/projects/business-development/Athlete-Executive-Development-Client) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Appointment Setter Partnership](https://www.freelancer.com/projects/appointment-setting/Appointment-Setter-Partnership) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Solar Appointment Setter & Zoom Closer](https://www.freelancer.com/projects/zoom/Solar-Appointment-Setter-Zoom-Closer) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [U.S.-Based B2B Appointment Setter – Commission-Based - Dental Software / Paid Training / L](https://www.freelancer.com/projects/appointment-setting/Based-Appointment-Setter-Commission) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (2)
 
