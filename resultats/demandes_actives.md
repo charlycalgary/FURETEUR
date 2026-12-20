@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2026-12-20 20:05
-**46 demandes actives** · **4 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-20 23:34
+**45 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (8)
 
@@ -42,17 +42,17 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (23)
+## Prise de rendez-vous (22)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Facebook and Instagram Ads Setup for Local Dental Clinic](https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Ads-Setup-for) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Cold Calling VA for Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Calling-for-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Grok Appointment Automation Training](https://www.freelancer.com/projects/automation/Grok-Appointment-Automation-Training) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Commission-Only Field Appointment Setter - Bengaluru Clinics](https://www.freelancer.com/projects/sales/Commission-Only-Field-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Facebook and Instagram Ads Setup for Local Dental Clinic](https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Ads-Setup-for) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Cold Calling VA for Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Calling-for-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Grok Appointment Automation Training](https://www.freelancer.com/projects/automation/Grok-Appointment-Automation-Training) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Commission-Only Field Appointment Setter - Bengaluru Clinics](https://www.freelancer.com/projects/sales/Commission-Only-Field-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Commission-only appointment setter for small business owners (remote)](https://www.freelancer.com/projects/telemarketing/Commission-only-appointment-setter-small) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Caller for Design Studio Leads](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Design-Studio) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Referral Outreach Virtual Assistant](https://www.freelancer.com/projects/crm/Referral-Outreach-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -68,7 +68,6 @@
 |  | ★★ | [Holistic Wellness Lead Generation Specialist](https://www.freelancer.com/projects/lead-generation/Holistic-Wellness-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Client Acquisition Partners Needed](https://www.freelancer.com/projects/b2b-marketing/Client-Acquisition-Partners-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Athlete/ Executive Development Client Acquisition Partner](https://www.freelancer.com/projects/business-development/Athlete-Executive-Development-Client) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [B2B Appointment Setter Partnership](https://www.freelancer.com/projects/appointment-setting/Appointment-Setter-Partnership) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (2)
 
