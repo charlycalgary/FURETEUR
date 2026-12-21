@@ -1,12 +1,13 @@
-# Fureteur — mis à jour le 2026-12-21 15:18
-**45 demandes actives** · **4 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-21 23:01
+**33 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (7)
+## Centres d'appels (8)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Need 50K Verified B2B Leads from USA – Multiple Industries](https://www.freelancer.com/projects/lead-generation/Need-Verified-Leads-from-USA) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -19,37 +20,18 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
-## Nettoyage / conciergerie (9)
-
-| | ★ | Demande | Source | Clôture | Contact |
-|---|---|---|---|---|---|
-|  | ★★★ | [Health Shared Services Provincial Health Corporation - Notice of Intent - Market Notice: F](https://purchasing.alberta.ca/posting/AB-2026-08248) | CanadaBuys / APC | 2027-01-05 | Lourdes Clemente / lourdes.clemente@healthsharedservices.ca |
-|  | ★★★ | [Smoky Lake County - Request for Proposal - Campground / Recreational Area Supervision & Ca](https://purchasing.alberta.ca/posting/AB-2026-08263) | CanadaBuys / APC | 2027-01-15 | Chyenne Shaw / cshaw@smokylakecounty.ab.ca / (780) 656-1592 |
-|  | ★★★ | [City of Edmonton - Negotiated Request for Proposal - 939553 Custodial Services for Standal](https://purchasing.alberta.ca/posting/AB-2026-08156) | CanadaBuys / APC | 2027-01-27 | Michelle Cloke / michelle.cloke@edmonton.ca / (780) 442-2627 |
-|  | ★★★ | [Flagstaff County - Request for Proposal - RFP2027-01 The Delivery of Janitorial Service Co](https://purchasing.alberta.ca/posting/AB-2026-08091) | CanadaBuys / APC | 2027-01-26 | Connie McArthur / cmcarthur@flagstaff.ab.ca / (780) 384-4115 |
-|  | ★★★ | [East Central Alberta Catholic Separate School Division - Invitation to Bid - Request for B](https://purchasing.alberta.ca/posting/AB-2026-08024) | CanadaBuys / APC | 2027-01-08 | Mary Ann Threinen / maryann.threinen@ecacs16.ab.ca / (780) 842-3992 |
-|  | ★★★ | [Workers' Compensation Board of Alberta - Request for Proposal -  RFP 2639AM Janitorial Ser](https://purchasing.alberta.ca/posting/AB-2026-07576) | CanadaBuys / APC | 2027-01-11 | Abhishek Mahanty / abhishek.mahanty@wcb.ab.ca / (587) 936-0615 |
-|  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
-|  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
-|  | ★★★ | [City of Edmonton - Notice of Award - 939411 EWMC Waste Sorting and Cleaning Services — The](https://purchasing.alberta.ca/posting/AB-2025-00578) | CanadaBuys / APC |  | Ashley Ebanks / ashley.ebanks@edmonton.ca |
-
-## Nettoyage commercial et industriel – Calgary et environs (3)
-
-| | ★ | Demande | Source | Clôture | Contact |
-|---|---|---|---|---|---|
-|  | ★★★ | [Workers' Compensation Board of Alberta - Request for Proposal -  RFP 2639AM Janitorial Ser](https://purchasing.alberta.ca/posting/AB-2026-07576) | CanadaBuys / APC | 2027-01-11 | Abhishek Mahanty / abhishek.mahanty@wcb.ab.ca / (587) 936-0615 |
-|  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
-|  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
-
 ## Prise de rendez-vous (23)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Japanese-English Executive Assistant KL](https://www.freelancer.com/projects/japanese-translator/Japanese-English-Executive-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Closer Social Selling SaaS Médico -- 3](https://www.freelancer.com/projects/internet-marketing/Closer-Social-Selling-SaaS-dico-40878005) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Commission-Based Appointment Setters for Walk-In Tub Sales](https://www.freelancer.com/projects/lead-generation/Commission-Based-Appointment-Setters-for) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Japanese-English Executive Assistant KL](https://www.freelancer.com/projects/japanese-translator/Japanese-English-Executive-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Build AI Lead Generation Assistants](https://www.freelancer.com/projects/ai-chatbot-development/Build-Lead-Generation-Assistants) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Agency-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Facebook and Instagram Ads Setup for Local Dental Clinic](https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Ads-Setup-for) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -60,18 +42,14 @@
 |  | ★★ | [Cold Caller for Design Studio Leads](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Design-Studio) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Referral Outreach Virtual Assistant](https://www.freelancer.com/projects/crm/Referral-Outreach-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Ayurvedic & Acupuncture Ad Campaign](https://www.freelancer.com/projects/advertising/Ayurvedic-Acupuncture-Campaign) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Remote Cold Caller for Canadian Businesses](https://www.freelancer.com/projects/cold-calling/Remote-Cold-Caller-for-Canadian) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dental AI Booking Prompt Copy](https://www.freelancer.com/projects/ai-chatbot/Dental-Booking-Prompt-Copy) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [German B2B Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/German-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote B2B Sales Representative (US/Europe) - Commission Only](https://www.freelancer.com/projects/b2b-marketing/Remote-Sales-Representative-Europe) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Phone Sales Rep (US/Canada/UK) - USD 150/month base + 10% recurring commission](https://www.freelancer.com/projects/cold-calling/Remote-Phone-Sales-Rep-Canada) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Appointment Setter](https://www.freelancer.com/projects/lead-generation/Sales-Appointment-Setter-fix) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Holistic Wellness Lead Generation Specialist](https://www.freelancer.com/projects/lead-generation/Holistic-Wellness-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [B2B Client Acquisition Partners Needed](https://www.freelancer.com/projects/b2b-marketing/Client-Acquisition-Partners-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 
-## Soudure / welding (2)
+## Soudure / welding (1)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-|  | ★★★ | [Lakeland College - Request for Proposal - Miller Dynasty300 Autoline 208-600 welding sourc](https://purchasing.alberta.ca/posting/AB-2026-07998) | CanadaBuys / APC | 2026-12-22 | Owen Lakusta / owen.lakusta@lakelandcollege.ca / (780) 853-8819 |
 |  | ★★★ | [W6895-270580 - RFSO - High Pressure and Standard Welding — Please note that late submissio](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031753?anId=ANONYMOUS) | CanadaBuys | 2027-01-12 | Abou Ahmad, Kassan (SPAC/PSPC) (il-lui / he-him) / kassan.abouahmad@tpsgc-pwgsc.gc.ca |
