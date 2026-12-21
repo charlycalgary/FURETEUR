@@ -1,6 +1,9 @@
-## 3 nouvelle(s) demande(s) active(s)
+## 4 nouvelle(s) demande(s) active(s)
+
+### Centres d'appels
+- ★★ [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) (Freelancer.com — Client Freelancer (nom non public))
+- ★★ [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) (Freelancer.com — Client Freelancer (nom non public))
 
 ### Prise de rendez-vous
-- ★★★ [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) (Freelancer.com — Client Freelancer (nom non public))
-- ★★ [Build AI Lead Generation Assistants](https://www.freelancer.com/projects/ai-chatbot-development/Build-Lead-Generation-Assistants) (Freelancer.com — Client Freelancer (nom non public))
-- ★★ [Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Agency-Appointments) (Freelancer.com — Client Freelancer (nom non public))
+- ★★ [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) (Freelancer.com — Client Freelancer (nom non public))
+- ★★ [Japanese-English Executive Assistant KL](https://www.freelancer.com/projects/japanese-translator/Japanese-English-Executive-Assistant) (Freelancer.com — Client Freelancer (nom non public))

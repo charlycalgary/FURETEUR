@@ -1,15 +1,14 @@
-# Fureteur — mis à jour le 2026-12-21 05:39
-**46 demandes actives** · **3 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-21 15:18
+**45 demandes actives** · **4 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (8)
+## Centres d'appels (7)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Need 50K Verified B2B Leads from USA – Multiple Industries](https://www.freelancer.com/projects/lead-generation/Need-Verified-Leads-from-USA) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Dialpad Call Routing Diagnosis](https://www.freelancer.com/projects/troubleshooting/Dialpad-Call-Routing-Diagnosis) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [B2B SaaS Closer / LinkedIn & Cold Outreach Rep — 35%–40% High-Ticket Commission (Cybersecu](https://www.freelancer.com/projects/b2b-marketing/SaaS-Closer-LinkedIn-Cold-Outreach) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Bilingual Call Support in Equatorial Guinea](https://www.freelancer.com/projects/account-management/Bilingual-Call-Support-Equatorial-Guinea) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [English Customer Support Agents Needed/Pakistan only](https://www.freelancer.com/projects/customer-service/English-Customer-Support-Agents-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -46,12 +45,13 @@
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Build AI Lead Generation Assistants](https://www.freelancer.com/projects/ai-chatbot-development/Build-Lead-Generation-Assistants) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Agency-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Japanese-English Executive Assistant KL](https://www.freelancer.com/projects/japanese-translator/Japanese-English-Executive-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★★ | [Trilingual Virtual Receptionist Needed](https://www.freelancer.com/projects/customer-service/Trilingual-Virtual-Receptionist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Build AI Lead Generation Assistants](https://www.freelancer.com/projects/ai-chatbot-development/Build-Lead-Generation-Assistants) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Agency-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Facebook and Instagram Ads Setup for Local Dental Clinic](https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Ads-Setup-for) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Calling VA for Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Calling-for-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Grok Appointment Automation Training](https://www.freelancer.com/projects/automation/Grok-Appointment-Automation-Training) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -65,7 +65,6 @@
 |  | ★★ | [German B2B Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/German-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote B2B Sales Representative (US/Europe) - Commission Only](https://www.freelancer.com/projects/b2b-marketing/Remote-Sales-Representative-Europe) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Phone Sales Rep (US/Canada/UK) - USD 150/month base + 10% recurring commission](https://www.freelancer.com/projects/cold-calling/Remote-Phone-Sales-Rep-Canada) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Commission-Based Service Sales Calls](https://www.freelancer.com/projects/sales-management/Commission-Based-Service-Sales-Calls) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Appointment Setter](https://www.freelancer.com/projects/lead-generation/Sales-Appointment-Setter-fix) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Holistic Wellness Lead Generation Specialist](https://www.freelancer.com/projects/lead-generation/Holistic-Wellness-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Client Acquisition Partners Needed](https://www.freelancer.com/projects/b2b-marketing/Client-Acquisition-Partners-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
