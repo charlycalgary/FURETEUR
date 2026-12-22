@@ -1,18 +1,15 @@
-# Fureteur — mis à jour le 2026-12-22 03:56
-**33 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-22 11:36
+**30 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (8)
+## Centres d'appels (5)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Need 50K Verified B2B Leads from USA – Multiple Industries](https://www.freelancer.com/projects/lead-generation/Need-Verified-Leads-from-USA) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [English Customer Support Agents Needed/Pakistan only](https://www.freelancer.com/projects/customer-service/English-Customer-Support-Agents-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (1)
 
@@ -24,13 +21,13 @@
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [USA Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/USA-Cold-Caller-for-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Closer Social Selling SaaS Médico -- 3](https://www.freelancer.com/projects/internet-marketing/Closer-Social-Selling-SaaS-dico-40878005) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Commission-Based Appointment Setters for Walk-In Tub Sales](https://www.freelancer.com/projects/lead-generation/Commission-Based-Appointment-Setters-for) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Claimant Follow-Up & Conversion Specialist -- 2](https://www.freelancer.com/projects/data-entry/Claimant-Follow-Conversion-Specialist) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Japanese-English Executive Assistant KL](https://www.freelancer.com/projects/japanese-translator/Japanese-English-Executive-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Build AI Lead Generation Assistants](https://www.freelancer.com/projects/ai-chatbot-development/Build-Lead-Generation-Assistants) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Agency-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
