@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-22 11:36
-**30 demandes actives** · **1 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-22 19:20
+**33 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (5)
+## Centres d'appels (6)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -17,14 +18,17 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
-## Prise de rendez-vous (23)
+## Prise de rendez-vous (25)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [USA Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/USA-Cold-Caller-for-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Trouver des clients vidéo locaux](https://www.freelancer.com/projects/video-editing/Trouver-des-clients-vid-locaux) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Healthcare Sales Executives & Paid Interns for Chennai & Bangalore](https://www.freelancer.com/projects/sales/Healthcare-Sales-Executives-Paid-Interns) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [AI Automation Specialist Network](https://www.freelancer.com/projects/ai-automation/Automation-Specialist-Network) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [USA Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/USA-Cold-Caller-for-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Closer Social Selling SaaS Médico -- 3](https://www.freelancer.com/projects/internet-marketing/Closer-Social-Selling-SaaS-dico-40878005) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Commission-Based Appointment Setters for Walk-In Tub Sales](https://www.freelancer.com/projects/lead-generation/Commission-Based-Appointment-Setters-for) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -43,7 +47,6 @@
 |  | ★★ | [German B2B Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/German-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote B2B Sales Representative (US/Europe) - Commission Only](https://www.freelancer.com/projects/b2b-marketing/Remote-Sales-Representative-Europe) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Phone Sales Rep (US/Canada/UK) - USD 150/month base + 10% recurring commission](https://www.freelancer.com/projects/cold-calling/Remote-Phone-Sales-Rep-Canada) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [B2B Sales Appointment Setter](https://www.freelancer.com/projects/lead-generation/Sales-Appointment-Setter-fix) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
