@@ -1,11 +1,11 @@
-# Fureteur — mis à jour le 2026-12-23 00:29
-**35 demandes actives** · **2 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-23 07:15
+**35 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (7)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -23,10 +23,10 @@
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Trouver des clients vidéo locaux](https://www.freelancer.com/projects/video-editing/Trouver-des-clients-vid-locaux) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Healthcare Sales Executives & Paid Interns for Chennai & Bangalore](https://www.freelancer.com/projects/sales/Healthcare-Sales-Executives-Paid-Interns) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [AI Automation Specialist Network](https://www.freelancer.com/projects/ai-automation/Automation-Specialist-Network) | Freelancer.com |  | Soumissionner sur la page du projet |
