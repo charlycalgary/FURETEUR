@@ -1,14 +1,13 @@
-# Fureteur — mis à jour le 2026-12-23 07:15
-**35 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-23 14:56
+**36 demandes actives** · **3 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (7)
+## Centres d'appels (6)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
 |  | ★★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -19,10 +18,13 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
-## Prise de rendez-vous (26)
+## Prise de rendez-vous (28)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Téléprospecteur B2B pour couvreurs français](https://www.freelancer.com/projects/cold-calling/prospecteur-pour-couvreurs-fran-ais) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Book Meetings With Swiss Solar Installers](https://www.freelancer.com/projects/lead-generation/Book-Meetings-With-Swiss-Solar) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -43,7 +45,6 @@
 |  | ★★ | [Commission-Only Field Appointment Setter - Bengaluru Clinics](https://www.freelancer.com/projects/sales/Commission-Only-Field-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Commission-only appointment setter for small business owners (remote)](https://www.freelancer.com/projects/telemarketing/Commission-only-appointment-setter-small) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Caller for Design Studio Leads](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Design-Studio) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Referral Outreach Virtual Assistant](https://www.freelancer.com/projects/crm/Referral-Outreach-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Ayurvedic & Acupuncture Ad Campaign](https://www.freelancer.com/projects/advertising/Ayurvedic-Acupuncture-Campaign) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dental AI Booking Prompt Copy](https://www.freelancer.com/projects/ai-chatbot/Dental-Booking-Prompt-Copy) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [German B2B Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/German-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
