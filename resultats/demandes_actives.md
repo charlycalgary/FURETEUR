@@ -1,11 +1,12 @@
-# Fureteur — mis à jour le 2026-12-22 19:20
-**33 demandes actives** · **1 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-23 00:29
+**35 demandes actives** · **2 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (6)
+## Centres d'appels (7)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Asesor Comercial Remoto para México -- 2](https://www.freelancer.com/projects/telemarketing/Asesor-Comercial-Remoto-para-xico) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -18,10 +19,11 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
-## Prise de rendez-vous (25)
+## Prise de rendez-vous (26)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
