@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2026-12-23 14:56
-**36 demandes actives** · **3 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-23 20:41
+**49 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (6)
 
@@ -18,16 +18,39 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
-## Prise de rendez-vous (28)
+## Nettoyage / conciergerie (9)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Téléprospecteur B2B pour couvreurs français](https://www.freelancer.com/projects/cold-calling/prospecteur-pour-couvreurs-fran-ais) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Book Meetings With Swiss Solar Installers](https://www.freelancer.com/projects/lead-generation/Book-Meetings-With-Swiss-Solar) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★★ | [Health Shared Services Provincial Health Corporation - Notice of Intent - Market Notice: F](https://purchasing.alberta.ca/posting/AB-2026-08248) | CanadaBuys / APC | 2027-01-05 | Lourdes Clemente / lourdes.clemente@healthsharedservices.ca |
+|  | ★★★ | [Smoky Lake County - Request for Proposal - Campground / Recreational Area Supervision & Ca](https://purchasing.alberta.ca/posting/AB-2026-08263) | CanadaBuys / APC | 2027-01-15 | Chyenne Shaw / cshaw@smokylakecounty.ab.ca / (780) 656-1592 |
+|  | ★★★ | [City of Edmonton - Negotiated Request for Proposal - 939553 Custodial Services for Standal](https://purchasing.alberta.ca/posting/AB-2026-08156) | CanadaBuys / APC | 2027-01-27 | Michelle Cloke / michelle.cloke@edmonton.ca / (780) 442-2627 |
+|  | ★★★ | [Flagstaff County - Request for Proposal - RFP2027-01 The Delivery of Janitorial Service Co](https://purchasing.alberta.ca/posting/AB-2026-08091) | CanadaBuys / APC | 2027-01-26 | Connie McArthur / cmcarthur@flagstaff.ab.ca / (780) 384-4115 |
+|  | ★★★ | [East Central Alberta Catholic Separate School Division - Invitation to Bid - Request for B](https://purchasing.alberta.ca/posting/AB-2026-08024) | CanadaBuys / APC | 2027-01-08 | Mary Ann Threinen / maryann.threinen@ecacs16.ab.ca / (780) 842-3992 |
+|  | ★★★ | [Workers' Compensation Board of Alberta - Request for Proposal -  RFP 2639AM Janitorial Ser](https://purchasing.alberta.ca/posting/AB-2026-07576) | CanadaBuys / APC | 2027-01-11 | Abhishek Mahanty / abhishek.mahanty@wcb.ab.ca / (587) 936-0615 |
+|  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
+|  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
+|  | ★★★ | [City of Edmonton - Notice of Award - 939411 EWMC Waste Sorting and Cleaning Services — The](https://purchasing.alberta.ca/posting/AB-2025-00578) | CanadaBuys / APC |  | Ashley Ebanks / ashley.ebanks@edmonton.ca |
+
+## Nettoyage commercial et industriel – Calgary et environs (3)
+
+| | ★ | Demande | Source | Clôture | Contact |
+|---|---|---|---|---|---|
+|  | ★★★ | [Workers' Compensation Board of Alberta - Request for Proposal -  RFP 2639AM Janitorial Ser](https://purchasing.alberta.ca/posting/AB-2026-07576) | CanadaBuys / APC | 2027-01-11 | Abhishek Mahanty / abhishek.mahanty@wcb.ab.ca / (587) 936-0615 |
+|  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
+|  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
+
+## Prise de rendez-vous (29)
+
+| | ★ | Demande | Source | Clôture | Contact |
+|---|---|---|---|---|---|
+|  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/customer-service/Outbound-Appointment-Setter-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [B2B Cold Caller / Appointment Setter (Commercial Cleaning, US Eastern Hours)](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Appointment-Setter-40879917) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Téléprospecteur B2B pour couvreurs français](https://www.freelancer.com/projects/cold-calling/prospecteur-pour-couvreurs-fran-ais) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Book Meetings With Swiss Solar Installers](https://www.freelancer.com/projects/lead-generation/Book-Meetings-With-Swiss-Solar) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Trouver des clients vidéo locaux](https://www.freelancer.com/projects/video-editing/Trouver-des-clients-vid-locaux) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Healthcare Sales Executives & Paid Interns for Chennai & Bangalore](https://www.freelancer.com/projects/sales/Healthcare-Sales-Executives-Paid-Interns) | Freelancer.com |  | Soumissionner sur la page du projet |
