@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-24 16:30
-**48 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-24 21:59
+**50 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (7)
+## Centres d'appels (8)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+|  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Bearing Tele-Prospecting](https://www.freelancer.com/projects/b2b-marketing/Bearing-Tele-Prospecting) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call Centre Training Presentation](https://www.freelancer.com/projects/training-development/Call-Centre-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Vendedores SaaS B2B por Comisión](https://www.freelancer.com/projects/sales/Vendedores-SaaS-por-Comisi) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -41,13 +42,14 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (27)
+## Prise de rendez-vous (28)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Title: Arabic-Speaking Cold Caller & Virtual Assistant in Egypt (10–15 Days)](https://www.freelancer.com/projects/cold-calling/Title-Arabic-Speaking-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Counselling Platform Website and App](https://www.freelancer.com/projects/app-development/Counselling-Platform-Website-App) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [setup: AI Outreach Team for getting new clients](https://www.freelancer.com/projects/ai-chatbot-development/setup-Outreach-Team-for-getting) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller / Appointment Setter (Commercial Cleaning, US Eastern Hours)](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Appointment-Setter-40879917) | Freelancer.com |  | Soumissionner sur la page du projet |
