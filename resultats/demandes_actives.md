@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-23 20:41
-**49 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-24 01:29
+**50 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (6)
+## Centres d'appels (7)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Vendedores SaaS B2B por Comisión](https://www.freelancer.com/projects/sales/Vendedores-SaaS-por-Comisi) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Call Center Setup Specialist Needed](https://www.freelancer.com/projects/call-center/Call-Center-Setup-Specialist-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
