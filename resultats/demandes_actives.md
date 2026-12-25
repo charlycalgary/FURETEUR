@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2026-12-25 17:45
-**47 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-25 22:54
+**46 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (8)
 
@@ -42,7 +42,7 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (25)
+## Prise de rendez-vous (24)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -70,7 +70,6 @@
 |  | ★★ | [Cold Caller for Design Studio Leads](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Design-Studio) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Ayurvedic & Acupuncture Ad Campaign](https://www.freelancer.com/projects/advertising/Ayurvedic-Acupuncture-Campaign) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dental AI Booking Prompt Copy](https://www.freelancer.com/projects/ai-chatbot/Dental-Booking-Prompt-Copy) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [German B2B Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/German-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
