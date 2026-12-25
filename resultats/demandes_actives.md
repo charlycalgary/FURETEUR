@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2026-12-25 10:31
-**49 demandes actives** · **2 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-25 17:45
+**47 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (8)
 
@@ -42,14 +42,14 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (27)
+## Prise de rendez-vous (25)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Language Education Scheduling Assistant](https://www.freelancer.com/projects/customer-service/Language-Education-Scheduling-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Language Education Scheduling Assistant](https://www.freelancer.com/projects/customer-service/Language-Education-Scheduling-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Title: Arabic-Speaking Cold Caller & Virtual Assistant in Egypt (10–15 Days)](https://www.freelancer.com/projects/cold-calling/Title-Arabic-Speaking-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Counselling Platform Website and App](https://www.freelancer.com/projects/app-development/Counselling-Platform-Website-App) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller / Appointment Setter (Commercial Cleaning, US Eastern Hours)](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Appointment-Setter-40879917) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -71,8 +71,6 @@
 |  | ★★ | [Ayurvedic & Acupuncture Ad Campaign](https://www.freelancer.com/projects/advertising/Ayurvedic-Acupuncture-Campaign) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dental AI Booking Prompt Copy](https://www.freelancer.com/projects/ai-chatbot/Dental-Booking-Prompt-Copy) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [German B2B Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/German-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Remote B2B Sales Representative (US/Europe) - Commission Only](https://www.freelancer.com/projects/b2b-marketing/Remote-Sales-Representative-Europe) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Remote Phone Sales Rep (US/Canada/UK) - USD 150/month base + 10% recurring commission](https://www.freelancer.com/projects/cold-calling/Remote-Phone-Sales-Rep-Canada) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
