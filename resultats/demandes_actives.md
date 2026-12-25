@@ -1,11 +1,11 @@
-# Fureteur — mis à jour le 2026-12-25 02:35
-**50 demandes actives** · **1 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-25 10:31
+**49 demandes actives** · **2 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (9)
+## Centres d'appels (8)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [AI Dialer & SMS Specialist — New Online Vitamin Store (Budget-Friendly)](https://www.freelancer.com/projects/compliance/Dialer-SMS-Specialist-New-Online) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [AI Dialer & SMS Specialist — New Online Vitamin Store (Budget-Friendly)](https://www.freelancer.com/projects/compliance/Dialer-SMS-Specialist-New-Online) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Bearing Tele-Prospecting](https://www.freelancer.com/projects/b2b-marketing/Bearing-Tele-Prospecting) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call Centre Training Presentation](https://www.freelancer.com/projects/training-development/Call-Centre-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -13,7 +13,6 @@
 |  | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Part-Time Remote Call Support](https://www.freelancer.com/projects/telemarketing/Part-Time-Remote-Call-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (1)
 
@@ -47,12 +46,12 @@
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Language Education Scheduling Assistant](https://www.freelancer.com/projects/customer-service/Language-Education-Scheduling-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/lead-generation/Outbound-Appointment-Setter-Needed-40873778) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Title: Arabic-Speaking Cold Caller & Virtual Assistant in Egypt (10–15 Days)](https://www.freelancer.com/projects/cold-calling/Title-Arabic-Speaking-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Counselling Platform Website and App](https://www.freelancer.com/projects/app-development/Counselling-Platform-Website-App) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [setup: AI Outreach Team for getting new clients](https://www.freelancer.com/projects/ai-chatbot-development/setup-Outreach-Team-for-getting) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller / Appointment Setter (Commercial Cleaning, US Eastern Hours)](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Appointment-Setter-40879917) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Téléprospecteur B2B pour couvreurs français](https://www.freelancer.com/projects/cold-calling/prospecteur-pour-couvreurs-fran-ais) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Healthcare Sales Executives & Paid Interns for Chennai & Bangalore](https://www.freelancer.com/projects/sales/Healthcare-Sales-Executives-Paid-Interns) | Freelancer.com |  | Soumissionner sur la page du projet |

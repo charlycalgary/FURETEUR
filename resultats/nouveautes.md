@@ -1,4 +1,5 @@
-## 1 nouvelle(s) demande(s) active(s)
+## 2 nouvelle(s) demande(s) active(s)
 
-### Centres d'appels
-- ★★ [AI Dialer & SMS Specialist — New Online Vitamin Store (Budget-Friendly)](https://www.freelancer.com/projects/compliance/Dialer-SMS-Specialist-New-Online) (Freelancer.com — Client Freelancer (nom non public))
+### Prise de rendez-vous
+- ★★ [Language Education Scheduling Assistant](https://www.freelancer.com/projects/customer-service/Language-Education-Scheduling-Assistant) (Freelancer.com — Client Freelancer (nom non public))
+- ★★ [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) (Freelancer.com — Client Freelancer (nom non public))
