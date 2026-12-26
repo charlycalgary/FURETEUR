@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-25 22:54
-**46 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-26 02:59
+**48 demandes actives** · **2 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (8)
+## Centres d'appels (9)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [AI Dialer & SMS Specialist — New Online Vitamin Store (Budget-Friendly)](https://www.freelancer.com/projects/compliance/Dialer-SMS-Specialist-New-Online) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Bearing Tele-Prospecting](https://www.freelancer.com/projects/b2b-marketing/Bearing-Tele-Prospecting) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -42,10 +43,11 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (24)
+## Prise de rendez-vous (25)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Commission-Only Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Language Education Scheduling Assistant](https://www.freelancer.com/projects/customer-service/Language-Education-Scheduling-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
