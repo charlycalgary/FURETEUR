@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-26 09:57
-**47 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-26 16:25
+**47 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (9)
+## Centres d'appels (10)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Remote Calling Executives for Lead Generation](https://www.freelancer.com/projects/lead-generation/Remote-Calling-Executives-for-Lead) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [AI Dialer & SMS Specialist — New Online Vitamin Store (Budget-Friendly)](https://www.freelancer.com/projects/compliance/Dialer-SMS-Specialist-New-Online) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -43,7 +44,7 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (24)
+## Prise de rendez-vous (23)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -70,7 +71,6 @@
 |  | ★★ | [Commission-Only Field Appointment Setter - Bengaluru Clinics](https://www.freelancer.com/projects/sales/Commission-Only-Field-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Commission-only appointment setter for small business owners (remote)](https://www.freelancer.com/projects/telemarketing/Commission-only-appointment-setter-small) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Caller for Design Studio Leads](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Design-Studio) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Ayurvedic & Acupuncture Ad Campaign](https://www.freelancer.com/projects/advertising/Ayurvedic-Acupuncture-Campaign) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
