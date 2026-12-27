@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-27 19:46
-**43 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-27 23:53
+**42 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (10)
+## Centres d'appels (11)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Telecaller / Sales Caller for International Clients (Work From Home, Commission Based)](https://www.freelancer.com/projects/communications/Telecaller-Sales-Caller-for) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Outbound Calling for Dental CAD Leads](https://www.freelancer.com/projects/lead-generation/Outbound-Calling-for-Dental-CAD) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Calling Executives for Lead Generation](https://www.freelancer.com/projects/lead-generation/Remote-Calling-Executives-for-Lead) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -44,7 +45,7 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (19)
+## Prise de rendez-vous (17)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -65,8 +66,6 @@
 |  | ★★ | [Japanese-English Executive Assistant KL](https://www.freelancer.com/projects/japanese-translator/Japanese-English-Executive-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Build AI Lead Generation Assistants](https://www.freelancer.com/projects/ai-chatbot-development/Build-Lead-Generation-Assistants) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Caller for Agency Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Agency-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Facebook and Instagram Ads Setup for Local Dental Clinic](https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Ads-Setup-for) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Cold Calling VA for Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Calling-for-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
