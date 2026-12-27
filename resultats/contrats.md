@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-26 16:46
-**47 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-27 17:12
+**45 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (10)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+|  | ★★ | [Outbound Calling for Dental CAD Leads](https://www.freelancer.com/projects/lead-generation/Outbound-Calling-for-Dental-CAD) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Calling Executives for Lead Generation](https://www.freelancer.com/projects/lead-generation/Remote-Calling-Executives-for-Lead) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [AI Dialer & SMS Specialist — New Online Vitamin Store (Budget-Friendly)](https://www.freelancer.com/projects/compliance/Dialer-SMS-Specialist-New-Online) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -14,7 +15,6 @@
 |  | ★★ | [Vendedores SaaS B2B por Comisión](https://www.freelancer.com/projects/sales/Vendedores-SaaS-por-Comisi) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [IT Job Acquisition Cold Caller](https://www.freelancer.com/projects/cold-calling/Job-Acquisition-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Teleoperadores Remotos para Captación B2B](https://www.freelancer.com/projects/telemarketing/Teleoperadores-Remotos-para-Captaci) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (1)
 
@@ -44,7 +44,7 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (23)
+## Prise de rendez-vous (21)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -69,8 +69,6 @@
 |  | ★★ | [Cold Calling VA for Appointments](https://www.freelancer.com/projects/cold-calling/Cold-Calling-for-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Grok Appointment Automation Training](https://www.freelancer.com/projects/automation/Grok-Appointment-Automation-Training) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Commission-Only Field Appointment Setter - Bengaluru Clinics](https://www.freelancer.com/projects/sales/Commission-Only-Field-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Commission-only appointment setter for small business owners (remote)](https://www.freelancer.com/projects/telemarketing/Commission-only-appointment-setter-small) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Cold Caller for Design Studio Leads](https://www.freelancer.com/projects/cold-calling/Cold-Caller-for-Design-Studio) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
