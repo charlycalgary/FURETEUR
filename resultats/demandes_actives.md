@@ -1,11 +1,11 @@
-# Fureteur — mis à jour le 2026-12-26 20:53
-**47 demandes actives** · **1 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-27 00:47
+**47 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (11)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Outbound Calling for Dental CAD Leads](https://www.freelancer.com/projects/lead-generation/Outbound-Calling-for-Dental-CAD) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Outbound Calling for Dental CAD Leads](https://www.freelancer.com/projects/lead-generation/Outbound-Calling-for-Dental-CAD) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Calling Executives for Lead Generation](https://www.freelancer.com/projects/lead-generation/Remote-Calling-Executives-for-Lead) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [AI Dialer & SMS Specialist — New Online Vitamin Store (Budget-Friendly)](https://www.freelancer.com/projects/compliance/Dialer-SMS-Specialist-New-Online) | Freelancer.com |  | Soumissionner sur la page du projet |
