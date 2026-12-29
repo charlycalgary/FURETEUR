@@ -1,13 +1,18 @@
-# Fureteur — mis à jour le 2026-12-28 21:13
-**38 demandes actives** · **2 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-29 18:25
+**48 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (8)
+## Centres d'appels (13)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+|  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsA](https://www.freelancer.com/projects/ai-chatbot/Project-Title-Voice-Calling-Agent) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Lead Generation Representative – Property Management](https://www.freelancer.com/projects/lead-generation/Lead-Generation-Representative-Property) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Bilingual Inbound and Outbound Telemarketing](https://www.freelancer.com/projects/customer-service/Bilingual-Inbound-Outbound-Telemarketing) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Remote Phone & Admin Assistant](https://www.freelancer.com/projects/customer-service/Remote-Phone-Admin-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [sell websites and ai reception](https://www.freelancer.com/projects/sales/sell-websites-reception) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Campanha Call Center Telco e Energia](https://www.freelancer.com/projects/call-center/Campanha-Call-Center-Telco-Energia) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Book 10 Local Business Appointments](https://www.freelancer.com/projects/customer-service/Book-Local-Business-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Remote Calling Executives for Lead Generation](https://www.freelancer.com/projects/lead-generation/Remote-Calling-Executives-for-Lead) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Bearing Tele-Prospecting](https://www.freelancer.com/projects/b2b-marketing/Bearing-Tele-Prospecting) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -42,17 +47,24 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (16)
+## Prise de rendez-vous (21)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Buenos Aires Local Assistant](https://www.freelancer.com/projects/administrative-support/Buenos-Aires-Local-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Campagne de phoning qualifiée](https://www.freelancer.com/projects/telemarketing/Campagne-phoning-qualifi) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)](https://www.freelancer.com/projects/lead-generation/Sales-Role-Start-Setter-Grow) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Appointment Setter for M&A Firm: Pre-Booked Calls, Base + Commission](https://www.freelancer.com/projects/sales/Appointment-Setter-for-Firm-Pre) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Generate Qualified B2B HR Service Leads](https://www.freelancer.com/projects/business-development/Generate-Qualified-Service-Leads) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [UAE Market Research Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/UAE-Market-Research-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Lead Generation Representative – Property Management](https://www.freelancer.com/projects/lead-generation/Lead-Generation-Representative-Property) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Remote Phone & Admin Assistant](https://www.freelancer.com/projects/customer-service/Remote-Phone-Admin-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Buenos Aires Local Assistant](https://www.freelancer.com/projects/administrative-support/Buenos-Aires-Local-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Representatives – Restaurants, Food Trucks & Nightclubs](https://www.freelancer.com/projects/account-management/Sales-Representatives-Restaurants-Food) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Spanish-Speaking Cold Caller & Virtual Assistant in Venezuela (10–15 Days)](https://www.freelancer.com/projects/spanish-translator/Spanish-Speaking-Cold-Caller-Virtual) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Book 10 Local Business Appointments](https://www.freelancer.com/projects/customer-service/Book-Local-Business-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Administrative Support, Scheduling & Communication](https://www.freelancer.com/projects/administrative-support/Administrative-Support-Scheduling) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Instagram Outreach for Fitness Creators -- 2](https://www.freelancer.com/projects/instagram-marketing/Instagram-Outreach-for-Fitness-Creators-40886457) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Manage Messages and Appointment Bookings](https://www.freelancer.com/projects/customer-service/Manage-Messages-Appointment-Bookings) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -60,8 +72,6 @@
 |  | ★★ | [Counselling Platform Website and App](https://www.freelancer.com/projects/app-development/Counselling-Platform-Website-App) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller / Appointment Setter (Commercial Cleaning, US Eastern Hours)](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Appointment-Setter-40879917) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Téléprospecteur B2B pour couvreurs français](https://www.freelancer.com/projects/cold-calling/prospecteur-pour-couvreurs-fran-ais) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Healthcare Sales Executives & Paid Interns for Chennai & Bangalore](https://www.freelancer.com/projects/sales/Healthcare-Sales-Executives-Paid-Interns) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [AI Automation Specialist Network](https://www.freelancer.com/projects/ai-automation/Automation-Specialist-Network) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
