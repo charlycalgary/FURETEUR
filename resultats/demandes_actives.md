@@ -1,12 +1,12 @@
-# Fureteur — mis à jour le 2026-12-29 18:00
-**48 demandes actives** · **6 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-29 23:37
+**50 demandes actives** · **3 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (13)
+## Centres d'appels (12)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsA](https://www.freelancer.com/projects/ai-chatbot/Project-Title-Voice-Calling-Agent) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsA](https://www.freelancer.com/projects/ai-chatbot/Project-Title-Voice-Calling-Agent) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Lead Generation Representative – Property Management](https://www.freelancer.com/projects/lead-generation/Lead-Generation-Representative-Property) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Bilingual Inbound and Outbound Telemarketing](https://www.freelancer.com/projects/customer-service/Bilingual-Inbound-Outbound-Telemarketing) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Phone & Admin Assistant](https://www.freelancer.com/projects/customer-service/Remote-Phone-Admin-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -17,7 +17,6 @@
 |  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Bearing Tele-Prospecting](https://www.freelancer.com/projects/b2b-marketing/Bearing-Tele-Prospecting) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call Centre Training Presentation](https://www.freelancer.com/projects/training-development/Call-Centre-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [International BPO Sales Partner Needed](https://www.freelancer.com/projects/b2b-marketing/International-BPO-Sales-Partner-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (1)
 
@@ -47,15 +46,18 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (21)
+## Prise de rendez-vous (24)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Campagne de phoning qualifiée](https://www.freelancer.com/projects/telemarketing/Campagne-phoning-qualifi) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)](https://www.freelancer.com/projects/lead-generation/Sales-Role-Start-Setter-Grow) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Appointment Setter for M&A Firm: Pre-Booked Calls, Base + Commission](https://www.freelancer.com/projects/sales/Appointment-Setter-for-Firm-Pre) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [B2B Appointment Setting Assistant (English, Spanish or Bilingual)](https://www.freelancer.com/projects/customer-service/Bilingual-Appointment-Setting-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Call U.S. Dealerships for Rate Data](https://www.freelancer.com/projects/data-collection/Call-Dealerships-for-Rate-Data) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Cold Calling Appointment Setter](https://www.freelancer.com/projects/appointment-setting/Cold-Calling-Appointment-Setter-40888923) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Campagne de phoning qualifiée](https://www.freelancer.com/projects/telemarketing/Campagne-phoning-qualifi) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)](https://www.freelancer.com/projects/lead-generation/Sales-Role-Start-Setter-Grow) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Appointment Setter for M&A Firm: Pre-Booked Calls, Base + Commission](https://www.freelancer.com/projects/sales/Appointment-Setter-for-Firm-Pre) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Generate Qualified B2B HR Service Leads](https://www.freelancer.com/projects/business-development/Generate-Qualified-Service-Leads) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [UAE Market Research Appointment Setter](https://www.freelancer.com/projects/b2b-marketing/UAE-Market-Research-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Lead Generation Representative – Property Management](https://www.freelancer.com/projects/lead-generation/Lead-Generation-Representative-Property) | Freelancer.com |  | Soumissionner sur la page du projet |
