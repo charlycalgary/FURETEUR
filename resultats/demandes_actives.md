@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2026-12-29 23:37
-**50 demandes actives** · **3 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-30 06:24
+**50 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (12)
 
@@ -50,10 +50,10 @@
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [B2B Appointment Setting Assistant (English, Spanish or Bilingual)](https://www.freelancer.com/projects/customer-service/Bilingual-Appointment-Setting-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Call U.S. Dealerships for Rate Data](https://www.freelancer.com/projects/data-collection/Call-Dealerships-for-Rate-Data) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Cold Calling Appointment Setter](https://www.freelancer.com/projects/appointment-setting/Cold-Calling-Appointment-Setter-40888923) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Office Assistant for Admin Support](https://www.freelancer.com/projects/microsoft-office/Office-Assistant-for-Admin-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [B2B Appointment Setting Assistant (English, Spanish or Bilingual)](https://www.freelancer.com/projects/customer-service/Bilingual-Appointment-Setting-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Cold Calling Appointment Setter](https://www.freelancer.com/projects/appointment-setting/Cold-Calling-Appointment-Setter-40888923) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Campagne de phoning qualifiée](https://www.freelancer.com/projects/telemarketing/Campagne-phoning-qualifi) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)](https://www.freelancer.com/projects/lead-generation/Sales-Role-Start-Setter-Grow) | Freelancer.com |  | Soumissionner sur la page du projet |
