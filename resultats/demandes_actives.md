@@ -1,10 +1,12 @@
-# Fureteur — mis à jour le 2026-12-30 06:24
-**50 demandes actives** · **1 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-30 15:09
+**58 demandes actives** · **8 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (12)
+## Centres d'appels (14)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★★ | [Outbound Calling Agent Needed](https://www.freelancer.com/projects/customer-service/Outbound-Calling-Agent-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Australian Travel Lead Generation Partners](https://www.freelancer.com/projects/lead-generation/Australian-Travel-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsA](https://www.freelancer.com/projects/ai-chatbot/Project-Title-Voice-Calling-Agent) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Lead Generation Representative – Property Management](https://www.freelancer.com/projects/lead-generation/Lead-Generation-Representative-Property) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -18,10 +20,11 @@
 |  | ★★ | [B2B Bearing Tele-Prospecting](https://www.freelancer.com/projects/b2b-marketing/Bearing-Tele-Prospecting) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Call Centre Training Presentation](https://www.freelancer.com/projects/training-development/Call-Centre-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 
-## Cours de français (1)
+## Cours de français (2)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Verify Kannada Content for Grades 1–10](https://www.freelancer.com/projects/kannada-translator/Verify-Kannada-Content-for-Grades) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
 
 ## Nettoyage / conciergerie (9)
@@ -46,12 +49,17 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (24)
+## Prise de rendez-vous (29)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Office Assistant for Admin Support](https://www.freelancer.com/projects/microsoft-office/Office-Assistant-for-Admin-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★★ | [International Appointment Setter Needed from india](https://www.freelancer.com/projects/sales/International-Appointment-Setter-Needed-40890107) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [B2B Sales Rep for Mobile Car Repair (Messaging Outreach, Remote)](https://www.freelancer.com/projects/b2b-marketing/Sales-Rep-for-Mobile-Car) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [B2B Sales Partners for Fractional COO](https://www.freelancer.com/projects/b2b-marketing/Sales-Partners-for-Fractional-COO) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Recruit U.S. Commission-Only Cold Callers](https://www.freelancer.com/projects/cold-calling/Recruit-Commission-Only-Cold-Callers) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Australian Travel Lead Generation Partners](https://www.freelancer.com/projects/lead-generation/Australian-Travel-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Office Assistant for Admin Support](https://www.freelancer.com/projects/microsoft-office/Office-Assistant-for-Admin-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Appointment Setting Assistant (English, Spanish or Bilingual)](https://www.freelancer.com/projects/customer-service/Bilingual-Appointment-Setting-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Calling Appointment Setter](https://www.freelancer.com/projects/appointment-setting/Cold-Calling-Appointment-Setter-40888923) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
