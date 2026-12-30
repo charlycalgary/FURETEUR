@@ -1,19 +1,18 @@
-# Fureteur — mis à jour le 2026-12-30 15:09
-**58 demandes actives** · **8 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-30 21:23
+**56 demandes actives** · **4 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (14)
+## Centres d'appels (13)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★★ | [Outbound Calling Agent Needed](https://www.freelancer.com/projects/customer-service/Outbound-Calling-Agent-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Australian Travel Lead Generation Partners](https://www.freelancer.com/projects/lead-generation/Australian-Travel-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Australian Travel Lead Generation Partners](https://www.freelancer.com/projects/lead-generation/Australian-Travel-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsA](https://www.freelancer.com/projects/ai-chatbot/Project-Title-Voice-Calling-Agent) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Lead Generation Representative – Property Management](https://www.freelancer.com/projects/lead-generation/Lead-Generation-Representative-Property) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Bilingual Inbound and Outbound Telemarketing](https://www.freelancer.com/projects/customer-service/Bilingual-Inbound-Outbound-Telemarketing) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Phone & Admin Assistant](https://www.freelancer.com/projects/customer-service/Remote-Phone-Admin-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [sell websites and ai reception](https://www.freelancer.com/projects/sales/sell-websites-reception) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Campanha Call Center Telco e Energia](https://www.freelancer.com/projects/call-center/Campanha-Call-Center-Telco-Energia) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Book 10 Local Business Appointments](https://www.freelancer.com/projects/customer-service/Book-Local-Business-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -24,8 +23,8 @@
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Verify Kannada Content for Grades 1–10](https://www.freelancer.com/projects/kannada-translator/Verify-Kannada-Content-for-Grades) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [Second Language Training Services —  REQUEST FOR PROPOSALS &ndash; SECOND LANGUAGE TRAINI](https://www.merx.com/public/solicitations/4234844257/abstract?language=EN) | CanadaBuys | 2027-01-15 | Mukhim Shaikh / procurement@fcc-fac.ca |
+|  | ★★ | [Verify Kannada Content for Grades 1–10](https://www.freelancer.com/projects/kannada-translator/Verify-Kannada-Content-for-Grades) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Nettoyage / conciergerie (9)
 
@@ -49,18 +48,19 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (29)
+## Prise de rendez-vous (28)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★★ | [International Appointment Setter Needed from india](https://www.freelancer.com/projects/sales/International-Appointment-Setter-Needed-40890107) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [B2B Sales Rep for Mobile Car Repair (Messaging Outreach, Remote)](https://www.freelancer.com/projects/b2b-marketing/Sales-Rep-for-Mobile-Car) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [B2B Sales Partners for Fractional COO](https://www.freelancer.com/projects/b2b-marketing/Sales-Partners-for-Fractional-COO) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Recruit U.S. Commission-Only Cold Callers](https://www.freelancer.com/projects/cold-calling/Recruit-Commission-Only-Cold-Callers) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Australian Travel Lead Generation Partners](https://www.freelancer.com/projects/lead-generation/Australian-Travel-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★★ | [Outbound Appointment Setter Needed](https://www.freelancer.com/projects/appointment-setting/Outbound-Appointment-Setter-Needed-40880792) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [B2B Sales Closer for UGC Agency](https://www.freelancer.com/projects/b2b-marketing/Sales-Closer-for-UGC-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Drive Massage therapist Bookings on Social Media](https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★★ | [International Appointment Setter Needed from india](https://www.freelancer.com/projects/sales/International-Appointment-Setter-Needed-40890107) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [B2B Sales Rep for Mobile Car Repair (Messaging Outreach, Remote)](https://www.freelancer.com/projects/b2b-marketing/Sales-Rep-for-Mobile-Car) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [B2B Sales Partners for Fractional COO](https://www.freelancer.com/projects/b2b-marketing/Sales-Partners-for-Fractional-COO) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Recruit U.S. Commission-Only Cold Callers](https://www.freelancer.com/projects/cold-calling/Recruit-Commission-Only-Cold-Callers) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Australian Travel Lead Generation Partners](https://www.freelancer.com/projects/lead-generation/Australian-Travel-Lead-Generation) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Office Assistant for Admin Support](https://www.freelancer.com/projects/microsoft-office/Office-Assistant-for-Admin-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [B2B Appointment Setting Assistant (English, Spanish or Bilingual)](https://www.freelancer.com/projects/customer-service/Bilingual-Appointment-Setting-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Cold Calling Appointment Setter](https://www.freelancer.com/projects/appointment-setting/Cold-Calling-Appointment-Setter-40888923) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Campagne de phoning qualifiée](https://www.freelancer.com/projects/telemarketing/Campagne-phoning-qualifi) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -80,8 +80,6 @@
 |  | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Title: Arabic-Speaking Cold Caller & Virtual Assistant in Egypt (10–15 Days)](https://www.freelancer.com/projects/cold-calling/Title-Arabic-Speaking-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Counselling Platform Website and App](https://www.freelancer.com/projects/app-development/Counselling-Platform-Website-App) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [B2B Cold Caller / Appointment Setter (Commercial Cleaning, US Eastern Hours)](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Appointment-Setter-40879917) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Téléprospecteur B2B pour couvreurs français](https://www.freelancer.com/projects/cold-calling/prospecteur-pour-couvreurs-fran-ais) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
