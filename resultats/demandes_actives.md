@@ -1,12 +1,12 @@
-# Fureteur — mis à jour le 2026-12-31 02:40
-**52 demandes actives** · **2 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-31 02:41
+**52 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (13)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Fluent English Cold Caller Needed](https://www.freelancer.com/projects/cold-calling/Fluent-English-Cold-Caller-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Dedicated Administrative Support Agency Partner](https://www.freelancer.com/projects/administrative-support/Dedicated-Administrative-Support-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Fluent English Cold Caller Needed](https://www.freelancer.com/projects/cold-calling/Fluent-English-Cold-Caller-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Dedicated Administrative Support Agency Partner](https://www.freelancer.com/projects/administrative-support/Dedicated-Administrative-Support-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsA](https://www.freelancer.com/projects/ai-chatbot/Project-Title-Voice-Calling-Agent) | Freelancer.com |  | Soumissionner sur la page du projet |
