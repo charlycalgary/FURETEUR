@@ -1,7 +1,7 @@
-# Fureteur — mis à jour le 2026-12-31 10:54
-**48 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-31 18:45
+**47 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (10)
+## Centres d'appels (9)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -14,7 +14,6 @@
 |  | ★★ | [Remote Phone & Admin Assistant](https://www.freelancer.com/projects/customer-service/Remote-Phone-Admin-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Book 10 Local Business Appointments](https://www.freelancer.com/projects/customer-service/Book-Local-Business-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (2)
 
@@ -50,6 +49,7 @@
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
 |  | ★★★ | [International Appointment Setter Needed from india](https://www.freelancer.com/projects/sales/International-Appointment-Setter-Needed-40890107) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Book B2B Meetings for AI Marketing](https://www.freelancer.com/projects/ai-content-creation/Book-Meetings-for-Marketing) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Drive Massage therapist Bookings on Social Media](https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Rep for Mobile Car Repair (Messaging Outreach, Remote)](https://www.freelancer.com/projects/b2b-marketing/Sales-Rep-for-Mobile-Car) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -71,7 +71,6 @@
 |  | ★★ | [Manage Messages and Appointment Bookings](https://www.freelancer.com/projects/customer-service/Manage-Messages-Appointment-Bookings) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Title: Arabic-Speaking Cold Caller & Virtual Assistant in Egypt (10–15 Days)](https://www.freelancer.com/projects/cold-calling/Title-Arabic-Speaking-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
