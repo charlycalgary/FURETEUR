@@ -1,7 +1,7 @@
-# Fureteur — mis à jour le 2026-12-31 02:41
-**52 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2026-12-31 10:54
+**48 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (13)
+## Centres d'appels (10)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -9,15 +9,12 @@
 |  | ★★ | [Dedicated Administrative Support Agency Partner](https://www.freelancer.com/projects/administrative-support/Dedicated-Administrative-Support-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsA](https://www.freelancer.com/projects/ai-chatbot/Project-Title-Voice-Calling-Agent) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Lead Generation Representative – Property Management](https://www.freelancer.com/projects/lead-generation/Lead-Generation-Representative-Property) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Bilingual Inbound and Outbound Telemarketing](https://www.freelancer.com/projects/customer-service/Bilingual-Inbound-Outbound-Telemarketing) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Remote Phone & Admin Assistant](https://www.freelancer.com/projects/customer-service/Remote-Phone-Admin-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Book 10 Local Business Appointments](https://www.freelancer.com/projects/customer-service/Book-Local-Business-Appointments) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Customer Service Training Presentation](https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [B2B Bearing Tele-Prospecting](https://www.freelancer.com/projects/b2b-marketing/Bearing-Tele-Prospecting) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Call Centre Training Presentation](https://www.freelancer.com/projects/training-development/Call-Centre-Training-Presentation) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Cours de français (2)
 
@@ -48,7 +45,7 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (24)
+## Prise de rendez-vous (23)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -75,7 +72,6 @@
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Title: Arabic-Speaking Cold Caller & Virtual Assistant in Egypt (10–15 Days)](https://www.freelancer.com/projects/cold-calling/Title-Arabic-Speaking-Cold-Caller) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Counselling Platform Website and App](https://www.freelancer.com/projects/app-development/Counselling-Platform-Website-App) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
