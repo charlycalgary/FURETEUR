@@ -235,6 +235,31 @@ DEV_EXCLUDE = [
 for _k in ("centres_appels", "prise_rdv", "cours_francais", "tef_tcf"):
     CATEGORIES[_k]["exclude"] = CATEGORIES[_k]["exclude"] + DEV_EXCLUDE
 
+# Offres payées seulement à la commission (ou sans rémunération garantie) : écartées.
+# Signes forts : toujours écartés. Signes faibles (« commission-based », « % des ventes ») :
+# écartés sauf si l'offre mentionne aussi une paie garantie (taux horaire, salaire de base...).
+COMMISSION_STRONG = re.compile(
+    r"commission.{0,3}only|(100\s?%|purely|strictly|straight|solely|only)\s+(on\s+)?commission|"
+    r"commission\s+(pay|compensation|payment)s?\s+only|no\s+(base|fixed|hourly)\s+"
+    r"(pay|salary|rate|wage)|without\s+(a\s+)?(base|fixed)\s+(pay|salary)|\bunpaid\b|"
+    r"\b(revenue|rev|profit)[\s-]share|equity[\s-]only|uniquement\s+(a|à)\s+(la\s+)?commission|"
+    r"sans\s+salaire\s+(de\s+base|fixe)|commission\s+seulement", re.I)
+COMMISSION_WEAK = re.compile(
+    r"commission.{0,3}(based|basis|structure)|paid\s+(on|by|in|via|through)\s+commission|"
+    r"percentage\s+of\s+(each\s+)?(sale|sales|deal|revenue)|%\s+of\s+(each\s+)?"
+    r"(sale|sales|deal|closed)|r(e|é)mun(e|é)r(e|é)\s+(a|à)\s+la\s+commission", re.I)
+GUARANTEED_PAY = re.compile(
+    r"hourly|per\s+hour|/\s?(hr|hour|h)\b|base\s+(pay|salary)|salary|fixed\s+(pay|rate|fee)|"
+    r"taux\s+horaire|salaire|\$\s?\d+\s?(/|per)\s?(h|hr|hour)", re.I)
+
+
+def commission_only(text: str) -> bool:
+    t = norm(text)
+    if COMMISSION_STRONG.search(t):
+        return True
+    return bool(COMMISSION_WEAK.search(t)) and not GUARANTEED_PAY.search(t)
+
+
 INTENT_RE = re.compile(
     r"looking for|\bneed(s|ed|ing)?\b|seeking|searching for|\bwanted\b|\bhiring\b|"
     r"recommend|anyone know|does anyone|who (does|can|do)|\bquote\b|\bwtb\b|\biso\b|"
@@ -1127,7 +1152,7 @@ def collect_freelancer(cats: list[str], sess, max_age: int) -> list[dict]:
                 pid = p.get("id")
                 text = f"{p.get('title', '')} {p.get('description') or p.get('preview_description', '')}"
                 found = [c for c in categorize(text, remote) if (c, pid) not in seen]
-                if not found:
+                if not found or commission_only(text):
                     continue
                 ts = p.get("time_submitted") or p.get("submitdate")
                 when = pd.to_datetime(ts, unit="s", errors="coerce") if ts else pd.NaT
@@ -1187,7 +1212,7 @@ def feed_rows(items, source, cats, max_age, need_intent=True, lieu="") -> list[d
         content = strip_html(it["content"])
         text = f"{it['title']} {content}"
         found = categorize(text, cats)
-        if not found or (need_intent and not INTENT_RE.search(norm(text))):
+        if not found or (need_intent and not INTENT_RE.search(norm(text))) or commission_only(text):
             continue
         when = to_date(pd.Series([it["date"]])).iloc[0]
         if pd.notna(when) and (TODAY - when).days > max_age:
