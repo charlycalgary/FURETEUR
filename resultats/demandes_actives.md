@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2027-01-01 00:34
-**47 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2027-01-01 08:18
+**46 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (9)
 
@@ -44,7 +44,7 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (23)
+## Prise de rendez-vous (22)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
@@ -70,7 +70,6 @@
 |  | ★★ | [Administrative Support, Scheduling & Communication](https://www.freelancer.com/projects/administrative-support/Administrative-Support-Scheduling) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Manage Messages and Appointment Bookings](https://www.freelancer.com/projects/customer-service/Manage-Messages-Appointment-Bookings) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
