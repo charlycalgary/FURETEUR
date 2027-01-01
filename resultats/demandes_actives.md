@@ -1,5 +1,5 @@
-# Fureteur — mis à jour le 2027-01-01 08:18
-**46 demandes actives** · **0 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2027-01-01 17:23
+**49 demandes actives** · **3 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (9)
 
@@ -44,10 +44,13 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (22)
+## Prise de rendez-vous (25)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Video Editing and Dashboard Management](https://www.freelancer.com/projects/ai-chatbot/Video-Editing-Dashboard-Management) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Dog Grooming Booking Website](https://www.freelancer.com/projects/booking-system-development/Dog-Grooming-Booking-Website) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Recruit Consulting Agency Resellers](https://www.freelancer.com/projects/business-consultant/Recruit-Consulting-Agency-Resellers) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [International Appointment Setter Needed from india](https://www.freelancer.com/projects/sales/International-Appointment-Setter-Needed-40890107) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Book B2B Meetings for AI Marketing](https://www.freelancer.com/projects/ai-content-creation/Book-Meetings-for-Marketing) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
