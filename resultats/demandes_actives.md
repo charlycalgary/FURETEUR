@@ -1,11 +1,11 @@
-# Fureteur — mis à jour le 2027-01-01 17:23
-**49 demandes actives** · **3 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2027-01-01 23:37
+**49 demandes actives** · **1 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (9)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-|  | ★★ | [Fluent English Cold Caller Needed](https://www.freelancer.com/projects/cold-calling/Fluent-English-Cold-Caller-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Long-Term Personal & Executive Virtual Assistant / US Phone Calls, Research, Recruitment &](https://www.freelancer.com/projects/business-management/Long-Term-Personal-Executive-Virtual) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dedicated Administrative Support Agency Partner](https://www.freelancer.com/projects/administrative-support/Dedicated-Administrative-Support-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -48,17 +48,17 @@
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Video Editing and Dashboard Management](https://www.freelancer.com/projects/ai-chatbot/Video-Editing-Dashboard-Management) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Dog Grooming Booking Website](https://www.freelancer.com/projects/booking-system-development/Dog-Grooming-Booking-Website) | Freelancer.com |  | Soumissionner sur la page du projet |
-| 🆕 | ★★ | [Recruit Consulting Agency Resellers](https://www.freelancer.com/projects/business-consultant/Recruit-Consulting-Agency-Resellers) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [B2B Lead Generation & Appointment Setting for US 3PL and eCommerce Fulfillment Company](https://www.freelancer.com/projects/account-management/Lead-Generation-Appointment-Setting-for) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [International Appointment Setter Needed from india](https://www.freelancer.com/projects/sales/International-Appointment-Setter-Needed-40890107) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Video Editing and Dashboard Management](https://www.freelancer.com/projects/ai-chatbot/Video-Editing-Dashboard-Management) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Dog Grooming Booking Website](https://www.freelancer.com/projects/booking-system-development/Dog-Grooming-Booking-Website) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Recruit Consulting Agency Resellers](https://www.freelancer.com/projects/business-consultant/Recruit-Consulting-Agency-Resellers) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Book B2B Meetings for AI Marketing](https://www.freelancer.com/projects/ai-content-creation/Book-Meetings-for-Marketing) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Drive Massage therapist Bookings on Social Media](https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Rep for Mobile Car Repair (Messaging Outreach, Remote)](https://www.freelancer.com/projects/b2b-marketing/Sales-Rep-for-Mobile-Car) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Partners for Fractional COO](https://www.freelancer.com/projects/b2b-marketing/Sales-Partners-for-Fractional-COO) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Office Assistant for Admin Support](https://www.freelancer.com/projects/microsoft-office/Office-Assistant-for-Admin-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Cold Calling Appointment Setter](https://www.freelancer.com/projects/appointment-setting/Cold-Calling-Appointment-Setter-40888923) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Campagne de phoning qualifiée](https://www.freelancer.com/projects/telemarketing/Campagne-phoning-qualifi) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)](https://www.freelancer.com/projects/lead-generation/Sales-Role-Start-Setter-Grow) | Freelancer.com |  | Soumissionner sur la page du projet |
