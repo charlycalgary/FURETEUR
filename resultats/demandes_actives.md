@@ -1,4 +1,4 @@
-# Fureteur — mis à jour le 2026-12-31 18:45
+# Fureteur — mis à jour le 2027-01-01 00:34
 **47 demandes actives** · **0 nouveautés** depuis la dernière exécution
 
 ## Centres d'appels (9)
