@@ -1,10 +1,11 @@
-# Fureteur — mis à jour le 2026-12-31 18:13
-**47 demandes actives** · **1 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2027-01-01 18:35
+**50 demandes actives** · **8 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (9)
+## Centres d'appels (10)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Long-Term Personal & Executive Virtual Assistant / US Phone Calls, Research, Recruitment &](https://www.freelancer.com/projects/business-management/Long-Term-Personal-Executive-Virtual) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Fluent English Cold Caller Needed](https://www.freelancer.com/projects/cold-calling/Fluent-English-Cold-Caller-Needed) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dedicated Administrative Support Agency Partner](https://www.freelancer.com/projects/administrative-support/Dedicated-Administrative-Support-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -44,12 +45,15 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (23)
+## Prise de rendez-vous (25)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Book B2B Meetings for AI Marketing](https://www.freelancer.com/projects/ai-content-creation/Book-Meetings-for-Marketing) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [International Appointment Setter Needed from india](https://www.freelancer.com/projects/sales/International-Appointment-Setter-Needed-40890107) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Video Editing and Dashboard Management](https://www.freelancer.com/projects/ai-chatbot/Video-Editing-Dashboard-Management) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Dog Grooming Booking Website](https://www.freelancer.com/projects/booking-system-development/Dog-Grooming-Booking-Website) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Recruit Consulting Agency Resellers](https://www.freelancer.com/projects/business-consultant/Recruit-Consulting-Agency-Resellers) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Book B2B Meetings for AI Marketing](https://www.freelancer.com/projects/ai-content-creation/Book-Meetings-for-Marketing) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Drive Massage therapist Bookings on Social Media](https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Rep for Mobile Car Repair (Messaging Outreach, Remote)](https://www.freelancer.com/projects/b2b-marketing/Sales-Rep-for-Mobile-Car) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -70,7 +74,6 @@
 |  | ★★ | [Administrative Support, Scheduling & Communication](https://www.freelancer.com/projects/administrative-support/Administrative-Support-Scheduling) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Manage Messages and Appointment Bookings](https://www.freelancer.com/projects/customer-service/Manage-Messages-Appointment-Bookings) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller and Virtual Assistant](https://www.freelancer.com/projects/cold-calling/Cold-Caller-Virtual-Assistant) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Lead Generation for Lawn Services](https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Lawn-Services) | Freelancer.com |  | Soumissionner sur la page du projet |
 
 ## Soudure / welding (1)
 
@@ -78,18 +81,10 @@
 |---|---|---|---|---|---|
 |  | ★★★ | [W6895-270580 - RFSO - High Pressure and Standard Welding — Please note that late submissio](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031753?anId=ANONYMOUS) | CanadaBuys | 2027-01-12 | Abou Ahmad, Kassan (SPAC/PSPC) (il-lui / he-him) / kassan.abouahmad@tpsgc-pwgsc.gc.ca |
 
-## Nettoyage – Alberta — contrats qui finissent dans 6 mois ou moins (31)
+## Nettoyage – Alberta — contrats qui finissent dans 6 mois ou moins (24)
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
-| 2026-12-31 | NUNAVUT ARCTIC SERVICES LTD | Natural Resources Canada / Ressources naturelles Canada | 1,664,039 $ |   |
-| 2026-12-31 | SKYBLUE SERVICES CORPORATION | Agriculture and Agri-Food Canada / Agriculture et Agroalimentaire Canada | 881,888 $ |   |
-| 2026-12-31 | MP GROUP LTD | National Research Council Canada / Conseil national de recherches Canada | 147,010 $ |   |
-| 2026-12-31 | MP GROUP LTD | National Research Council Canada / Conseil national de recherches Canada | 99,900 $ |   |
-| 2026-12-31 | EcoPest Inc. | National Defence / Défense nationale | 99,245 $ |   |
-| 2026-12-31 | VM CLEANING SERVICES | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 89,964 $ |   |
-| 2026-12-31 | VM CLEANING SERVICES | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 59,976 $ | Ziwa, Qyitayo  |
-| 2026-12-31 | Canmore Corporate Cleaning (Canmore) | Municipal District of Bighorn No. 8 | 44,484 $ | Al Hogarth al.hogarth@mdbighorn.ca |
 | 2027-03-31 | SCOLLARD MAINTENANCE LTD. | Natural Resources Canada / Ressources naturelles Canada | 582,057 $ |   |
 | 2027-03-31 | 2808483 ALBERTA LTD (Rocky Mountain House) | Forestry and Parks | 165,000 $ | Hal Jeske hal.jeske@gov.ab.ca |
 | 2027-03-31 | DEEP CLEAN MAINTENANCE LTD. | Royal Canadian Mounted Police / Gendarmerie royale du Canada | 151,074 $ |   |
@@ -113,6 +108,7 @@
 | 2027-06-15 | Surety Cleaning (Calgary) | Town of Banff | 219,341 $ | Cassandra Thomson submit@banff.ca |
 | 2027-06-28 | 1082401 Alberta Inc. o/a Graham's Carpet Cleaning (Medicine Hat); 998151 Alberta Ltd. o/a  | City of Medicine Hat | 90,000 $ | Don Borrows donbor@medicinehat.ca |
 | 2027-06-28 | Integral Services Group (Alberta) Ltd. (Calgary) | City of Medicine Hat | 36,000 $ | Don Borrows donbor@medicinehat.ca |
+| 2027-06-30 | Acoustical Ceiling & Building Maintenance Ltd (edmonton) | Golden Hills School Division | 688,654 $ | Jim Pike jim.pike@ghsd75.ca |
 
 ## Centres d'appels – Canada — contrats qui finissent dans 6 mois ou moins (5)
 
@@ -124,7 +120,7 @@
 | 2027-03-31 | 9053-9776 Québec Inc | Department of Public Works and Government Services (PSPC) | 0 $ | Casale, Christopher (SPAC/PSPC) (il-lui / he-him) christopher.casale@tpsgc-pwgsc.gc.ca |
 | 2027-03-31 | HR Associates | Department of Public Works and Government Services (PSPC) | 0 $ | Casale, Christopher (SPAC/PSPC) (il-lui / he-him) christopher.casale@tpsgc-pwgsc.gc.ca |
 
-## Cours de français – Canada — contrats qui finissent dans 6 mois ou moins (12)
+## Cours de français – Canada — contrats qui finissent dans 6 mois ou moins (16)
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
@@ -140,14 +136,18 @@
 | 2027-03-31 | CARON PROFESSIONAL & LINGUISTIC TRAINING CENTRE LTD CENTRE DE FORMATION PROFESSIONNELLE ET | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
 | 2027-03-31 | École de langues ABCE inc./ ABCE Language School Inc. | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
 | 2027-04-30 | BERLITZ CANADA | Canadian Institutes of Health Research / Instituts de recherche en santé du Canada | 54,500 $ | Jeremy Chartrand  |
+| 2027-06-30 | 3005526 Canada Inc | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
+| 2027-06-30 | Talos Technologies Inc | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
+| 2027-06-30 | PME Création de valeur inc. | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
+| 2027-06-30 | Graybridge International Consulting Inc | Department of Public Works and Government Services (PSPC) | 0 $ | Ould Hamou, Zahoua (SPAC/PSPC) (elle-la / she-her) zahoua.ouldhamou@tpsgc-pwgsc.gc.ca |
 
 ## Nettoyage – Calgary et env. — contrats qui finissent dans 6 mois ou moins (6)
 
 | Fin | Gagnant | Donneur d'ouvrage | Valeur | Contact |
 |---|---|---|---|---|
-| 2026-12-31 | NUNAVUT ARCTIC SERVICES LTD | Natural Resources Canada / Ressources naturelles Canada | 1,664,039 $ |   |
 | 2027-01-31 | Mina's Contracting | Parks Canada Agency (PC) | 64,470 $ | Amy Barrett Lichter amy.barrettlichter@pc.gc.ca |
 | 2027-03-31 | Everest Commercial Cleaning Services | Parks Canada Agency (PC) | 84,773 $ | Daniel Nguyen daniel.nguyen@pc.gc.ca |
 | 2027-03-31 | EuroWorld Corporation | Parks Canada Agency (PC) | 44,100 $ | Ken Lacanilao kenneth.lacanilao@pc.gc.ca |
 | 2027-05-31 | Ozzard Environmental Inc. | Parks Canada Agency (PC) | 120,737 $ | Terry Imm Terry.Imm@pc.gc.ca |
 | 2027-06-15 | Surety Cleaning (Calgary) | Town of Banff | 219,341 $ | Cassandra Thomson submit@banff.ca |
+| 2027-06-30 | Acoustical Ceiling & Building Maintenance Ltd (edmonton) | Golden Hills School Division | 688,654 $ | Jim Pike jim.pike@ghsd75.ca |
