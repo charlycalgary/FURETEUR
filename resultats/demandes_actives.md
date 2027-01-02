@@ -1,11 +1,12 @@
-# Fureteur — mis à jour le 2027-01-02 06:11
-**47 demandes actives** · **1 nouveautés** depuis la dernière exécution
+# Fureteur — mis à jour le 2027-01-02 13:43
+**49 demandes actives** · **3 nouveautés** depuis la dernière exécution
 
-## Centres d'appels (9)
+## Centres d'appels (10)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
-| 🆕 | ★★ | [Real Estate Cold Calling Leads](https://www.freelancer.com/projects/cold-calling/Real-Estate-Cold-Calling-Leads) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Looking for Lab Access – Genesys Cloud CX, NICE CXone or Amazon Connect (Any One Platform)](https://www.freelancer.com/projects/bot-development/Looking-for-Lab-Access-Genesys) | Freelancer.com |  | Soumissionner sur la page du projet |
+|  | ★★ | [Real Estate Cold Calling Leads](https://www.freelancer.com/projects/cold-calling/Real-Estate-Cold-Calling-Leads) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Long-Term Personal & Executive Virtual Assistant / US Phone Calls, Research, Recruitment &](https://www.freelancer.com/projects/business-management/Long-Term-Personal-Executive-Virtual) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Dedicated Administrative Support Agency Partner](https://www.freelancer.com/projects/administrative-support/Dedicated-Administrative-Support-Agency) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Cold Caller for Meta Ads](https://www.freelancer.com/projects/b2b-marketing/Cold-Caller-for-Meta-Ads) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -44,10 +45,12 @@
 |  | ★★★ | [City of Calgary - Notice of Award -  25-0077 Cleaning of failed critical sanitary syphon -](https://purchasing.alberta.ca/posting/AB-2026-07414) | CanadaBuys / APC |  | Ryan Toews / ryan.toews2@calgary.ca |
 |  | ★★★ | [City of Calgary - Notice of Award - 24-1747 - Single Source Temporary LRT Station Janitori](https://purchasing.alberta.ca/posting/AB-2025-07909) | CanadaBuys / APC |  | Cathy Yang / jianhua.yang@calgary.ca / (403) 268-5769 |
 
-## Prise de rendez-vous (23)
+## Prise de rendez-vous (24)
 
 | | ★ | Demande | Source | Clôture | Contact |
 |---|---|---|---|---|---|
+| 🆕 | ★★ | [Instagram Content for Veterinary Clinic](https://www.freelancer.com/projects/content-creation/Instagram-Content-for-Veterinary-Clinic) | Freelancer.com |  | Soumissionner sur la page du projet |
+| 🆕 | ★★ | [Luxury Furniture Sales Lead Gen](https://www.freelancer.com/projects/lead-generation/Luxury-Furniture-Sales-Lead-Gen) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★★ | [International Appointment Setter Needed from india](https://www.freelancer.com/projects/sales/International-Appointment-Setter-Needed-40890107) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Lead Generation & Appointment Setting for US 3PL and eCommerce Fulfillment Company](https://www.freelancer.com/projects/account-management/Lead-Generation-Appointment-Setting-for) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Video Editing and Dashboard Management](https://www.freelancer.com/projects/ai-chatbot/Video-Editing-Dashboard-Management) | Freelancer.com |  | Soumissionner sur la page du projet |
@@ -58,7 +61,6 @@
 |  | ★★ | [Drive Massage therapist Bookings on Social Media](https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Rep for Mobile Car Repair (Messaging Outreach, Remote)](https://www.freelancer.com/projects/b2b-marketing/Sales-Rep-for-Mobile-Car) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [B2B Sales Partners for Fractional COO](https://www.freelancer.com/projects/b2b-marketing/Sales-Partners-for-Fractional-COO) | Freelancer.com |  | Soumissionner sur la page du projet |
-|  | ★★ | [Office Assistant for Admin Support](https://www.freelancer.com/projects/microsoft-office/Office-Assistant-for-Admin-Support) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Real Estate ISA Appointment Setter](https://www.freelancer.com/projects/lead-generation/Real-Estate-ISA-Appointment-Setter) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)](https://www.freelancer.com/projects/lead-generation/Sales-Role-Start-Setter-Grow) | Freelancer.com |  | Soumissionner sur la page du projet |
 |  | ★★ | [Appointment Setter for M&A Firm: Pre-Booked Calls, Base + Commission](https://www.freelancer.com/projects/sales/Appointment-Setter-for-Firm-Pre) | Freelancer.com |  | Soumissionner sur la page du projet |
